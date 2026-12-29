@@ -19,7 +19,7 @@ class ReviewsCarousel {
 
     async loadReviews() {
         try {
-            const response = await fetch('reviews.php');
+            const response = await fetch('review.php');
             if (!response.ok) {
                 throw new Error(`HTTP error! status: ${response.status}`);
             }
@@ -296,7 +296,7 @@ class ReviewsCarousel {
         try {
             console.log('Submitting review:', formData);
             
-            const response = await fetch('reviews.php', {
+            const response = await fetch('review.php', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',

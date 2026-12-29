@@ -347,6 +347,9 @@ main {
 
 .home-intro-image {
   flex: 1;
+  max-width: 500px;
+  aspect-ratio: 1 / 1;
+  min-height: 380px;
   border-radius: 15px;
   overflow: hidden;
   box-shadow: 0 8px 25px rgba(184, 92, 138, 0.3);
@@ -359,8 +362,8 @@ main {
 
 .home-intro-image img {
   width: 100%;
-  height: auto;
-  display: block;
+  height: 100%;
+  object-fit: cover;
 }
 
 /* Services Section */

@@ -19,8 +19,10 @@ class HouseReviewsCarousel {
 
     async loadReviews() {
         try {
-            // Updated to use PHP endpoint
-            const response = await fetch('/reviews.php');
+            const response = await fetch('review.php');
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
             this.reviews = await response.json();
             this.renderReviews();
         } catch (error) {
@@ -220,10 +222,24 @@ class HouseReviewsCarousel {
         submitBtn.textContent = 'Submitting...';
 
         const formData = {
-            name: document.getElementById('houseReviewerName').value,
-            review: document.getElementById('houseReviewText').value,
+            name: document.getElementById('houseReviewerName').value.trim(),
+            review: document.getElementById('houseReviewText').value.trim(),
             rating: this.selectedRating
         };
+
+        if (!formData.name) {
+            alert('Please enter your name');
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Submit Testimonial';
+            return;
+        }
+
+        if (!formData.review) {
+            alert('Please enter your review');
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Submit Testimonial';
+            return;
+        }
 
         if (!this.selectedRating) {
             alert('Please select a rating');
@@ -233,8 +249,7 @@ class HouseReviewsCarousel {
         }
 
         try {
-            // Updated to use PHP endpoint
-            const response = await fetch('/reviews.php', {
+            const response = await fetch('review.php', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -250,12 +265,10 @@ class HouseReviewsCarousel {
                 this.selectedRating = 0;
                 this.highlightStars(0);
                 await this.loadReviews();
-                // Navigate to the new review (first slide since sorted by newest)
                 this.currentSlide = 0;
                 this.updateSlidePosition();
                 this.updateNavigation();
                 
-                // Show success message
                 alert('Testimonial submitted successfully!');
             } else {
                 throw new Error(result.error || 'Failed to submit testimonial');
