@@ -1,292 +1,263 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eve Beauty Salon & Spa</title>
-    <meta name="description"
-        content="Eve Beauty Salon & SpaSalon offers professional hair styling, treatments, and beauty services for men, women, and children. Visit us for a luxurious experience.">
-    <link rel="icon" href="images/logo.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/load.css">
-    <link rel="stylesheet" href="css/review.css">
-
-    <script src="js/script.js" defer></script>
-    <script src="js/load.js" defer></script>
-    <script src="js/reviews.js" defer></script>
-    <!-- <script src="server.js" defer></script> -->
-
-
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Eve Beauty Salon & Spa | Hair, brows, skin and nails in Moncton</title>
+    <meta name="description" content="Hair, brows, facials, nails, waxing and henna for women, men and children at 16 Waterloo Street, Moncton. Private room available. Open Monday to Saturday.">
+    <meta name="theme-color" content="#080706">
+    <link rel="canonical" href="https://evebeautysalonandspa.com/">
+    <meta property="og:title" content="Eve Beauty Salon & Spa, Moncton">
+    <meta property="og:description" content="Hair, brows, facials, nails, waxing and henna for women, men and children.">
+    <meta property="og:image" content="https://evebeautysalonandspa.com/images/eve/salon.webp">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="images/eve/icon-180.png">
+    <link rel="apple-touch-icon" href="images/eve/icon-180.png">
+    <link rel="preload" href="fonts/belleza.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/home.css">
+    <script>document.documentElement.classList.add('js')</script>
+    <script src="js/site.js" defer></script>
+    <script src="js/home.js" defer></script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BeautySalon",
+        "name": "Eve Beauty Salon & Spa",
+        "url": "https://evebeautysalonandspa.com/",
+        "image": "https://evebeautysalonandspa.com/images/eve/salon.webp",
+        "telephone": "+1-506-899-5120",
+        "address": { "@type": "PostalAddress", "streetAddress": "16 Waterloo Street", "addressLocality": "Moncton", "addressRegion": "NB", "postalCode": "E1C 1A8", "addressCountry": "CA" },
+        "openingHours": "Mo-Sa 10:00-19:00",
+        "sameAs": ["https://www.instagram.com/samira.beautician", "https://www.facebook.com/Samira.beauty.center"]
+    }
+    </script>
 </head>
 
 <body>
-    <!-- this is for the loading animation -->
-    <div id="loading-screen">
-        <div class="logo-container">
-            <div class="spinning-logo">
-                <img src="images/logo.png" alt="Logo" class="logo-image">
-            </div>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Header: the same on every page. aria-current="page" marks the page you are on. -->
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="index.html" aria-label="Eve Beauty Salon & Spa, home">
+                <img src="images/eve/mark.webp" alt="" width="58" height="58">
+                <span><b>Eve</b><span>Beauty Salon & Spa</span></span>
+            </a>
+            <nav class="nav" aria-label="Main">
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a class="btn" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book</a>
+            </nav>
+            <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+        </div>
+    </header>
+    <div class="menu" id="menu">
+        <nav aria-label="Menu">
+            <ul>
+                <li style="--i:0"><a href="index.html" aria-current="page">Home</a></li>
+                <li style="--i:1"><a href="services.html">Services</a></li>
+                <li style="--i:2"><a href="gallery.html">Gallery</a></li>
+                <li style="--i:3"><a href="about.html">About</a></li>
+                <li style="--i:4"><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-foot">
+            <p data-hours>Open Monday to Saturday, 10 AM to 7 PM</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=16+Waterloo+St+Moncton+NB+E1C+1A8">16 Waterloo Street, Moncton</a>
+            <a href="tel:+15068995120">(506) 899-5120</a>
         </div>
     </div>
 
-
-    <!-- Header -->
-    <header>
-        <div class="container header-container">
-            <div class="logo">
-                <img src="images/logo.png" alt="Eve Beauty Salon & SpaSalon Logo"> <!--this is for the logo-->
-                <h1>Eve beauty Salon & Spa</h1>
-            </div>
-            <nav>
-                <ul>
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="gallery.html">Gallery</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                    <li class="color-animate"><a href="https://houseofthreading.com/index.html">House Of Threading</a></li>
-                </ul>
-                <button class="mobile-menu-btn">
-                    <i class="fas fa-bars"></i>
-                </button>
-            </nav>
-        </div>
-    </header>
-
-    <!-- Main Content -->
-    <main>
-        <!-- Hero Section -->
+    <main id="main">
         <section class="hero">
-            <div class="container ">
-                <h2>Beauty Beyond Boundaries</h2>
-                <p>At Eve Beauty Salon & Spa, we celebrate beauty in all its forms.
-                    From flawless cuts to glowing skin, our expert team delivers personalized care for women, men, and
-                    children.<br> <b>Step in, shine out.</b></p>
-                <a href="https://www.fresha.com/a/kingsman-moncton-154-humphrey-street-j0wposot/all-offer?venue=true"
-                    class="btn" style="background-color: var(--pink); border-color: var(--pink);">Book an
-                    Appointment</a>
-
-            </div>
-        </section>
-
-        <!-- Introduction Section -->
-        <section class="section bg-section1-color">
-            <div class="container ">
-                <div class="section-title">
-                    <h2>Welcome to Eve beauty Salon & Spa</h2>
+            <div class="wrap">
+                <div class="hero-copy">
+                    <h1>Leave loving the&nbsp;mirror</h1>
+                    <p class="lede">Hair, brows, skin and nails for women, men and children, at 16 Waterloo Street in Moncton.</p>
+                    <div class="btn-row">
+                        <a class="btn" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book a visit</a>
+                        <a class="btn btn-line" href="services.html">Services and prices</a>
+                    </div>
+                    <p class="hero-hours"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#clock"/></svg><span data-hours>Open Monday to Saturday, 10 AM to 7 PM</span></p>
                 </div>
-                <div class="home-intro">
-                    <div class="home-intro-text">
-                        <h3>Your Beauty Journey Starts Here</h3>
-                        <p>At Eve beauty Salon & Spa, we believe that everyone deserves to feel beautiful and
-                            confident. Our team of skilled professionals is dedicated to providing exceptional hair and
-                            beauty services in a relaxing and luxurious environment.</p>
-                        <P>Whether you're looking for a fresh new hairstyle, rejuvenating facial treatment, or perfect
-                            eyebrows, we have the expertise and premium products to exceed your expectations. We cater
-                            to men, women, and children, ensuring that everyone leaves our salon feeling refreshed and
-                            revitalized. <b><a style="color: #B85C8A; text-decoration: none;" href="#Hijab">PRIVATE ROOM
-                                    AVAILABLE FOR HIJABI WOMEN </b></a> </P>
-                        <a href="about.html" class="btn">Learn More About Us</a>
-                    </div>
-                    <div class="home-intro-image">
-                        <img src="images/indexsalonimage.jpeg" alt="Eve Beauty Salon & SpaSalon Interior">
-                    </div>
+                <div class="mirrors">
+                    <a class="mirror" href="services.html#hair"><img src="images/eve/mens-cut.webp" srcset="images/eve/mens-cut-s.webp 640w, images/eve/mens-cut.webp 1400w" sizes="(min-width: 900px) 700px, 420px" alt="Barber finishing a client's hair in low light" style="object-position:44% 50%"><span class="mirror-label">Hair</span></a>
+                    <a class="mirror" href="services.html#eyebrows"><img src="images/eve/threading.webp" srcset="images/eve/threading-s.webp 640w, images/eve/threading.webp 1400w" sizes="(min-width: 900px) 520px, 420px" alt="Client having her brows threaded" style="object-position:52% 40%"><span class="mirror-label">Brows</span></a>
+                    <a class="mirror" href="services.html#facial"><img src="images/eve/facial-glow.webp" srcset="images/eve/facial-glow-s.webp 640w, images/eve/facial-glow.webp 1400w" sizes="(min-width: 900px) 700px, 420px" alt="Mask being brushed on during a facial" style="object-position:47% 50%"><span class="mirror-label">Skin</span></a>
                 </div>
             </div>
         </section>
 
-        <!-- Featured Services Section -->
-        <section class="section" style="background-color: var(--light-gray);" id="Hijab">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Our Featured Services</h2>
-                </div>
-                <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/hait & style (1).png" alt="Hair Styling Service">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Hair Cut & Style</h3>
-                            <p>Professional cuts, styling, and coloring services for all hair types and preferences.</p>
-                            <div class="service-price">From $40</div>
-                        </div>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/Keratin-Treatment.jpg" alt="Keratin Treatment">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Keratin Treatment</h3>
-                            <p>Restore smoothness and shine to your hair with our premium keratin treatments.</p>
-                            <div class="service-price">From $180</div>
-                        </div>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/private-rooms (1).jpeg" alt="Facial Treatments">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Private Rooms</h3>
-                            <p>Our private styling rooms offer a comfortable, discreet space for haircuts, coloring,
-                                and treatments—perfect for Muslim women who wear the hijab.
-                                Enjoy professional hair services in complete privacy, with respect for your values and
-                                comfort...</p>
-                            <!-- <div class="service-price">From $65</div> -->
-                        </div>
-                    </div>
-                </div>
-                <div style="text-align: center; margin-top: 40px;">
-                    <a href="services.html" class="btn">View All Services</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Testimonials Section -->
         <section class="section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>What Our Clients Say</h2>
-                </div>
-                <div class="testimonial-section">
-                    <div class="reviews-section" id="reviewsSection">
-                        <div class="reviews-header">
-                            <h2 class="reviews-title">Customer Reviews</h2>
-                            <button class="add-review-btn" id="addReviewBtn" title="Add Review">+</button>
-                        </div>
-
-                        <div class="reviews-carousel" id="reviewsCarousel">
-                            <div class="reviews-track" id="reviewsTrack">
-                                <!-- Reviews will be loaded here -->
-                            </div>
-
-                            <button class="carousel-arrows arrow-left" id="prevBtn">‹</button>
-                            <button class="carousel-arrows arrow-right" id="nextBtn">›</button>
-                        </div>
-
-                        <div class="carousel-nav" id="carouselNav">
-                            <!-- Navigation dots will be added here -->
-                        </div>
-                    </div>
-
-                    <!-- Add Review Modal -->
-                    <div class="modal" id="reviewModal">
-                        <div class="modal-content">
-                            <span class="close-btn" id="closeModal">&times;</span>
-                            <h3>Add Your Review</h3>
-                            <form id="reviewForm">
-                                <div class="form-group">
-                                    <label for="reviewerName">Your Name</label>
-                                    <input type="text" id="reviewerName" name="name" required>
-                                </div>
-
-                                <div class="form-group">
-                                    <label>Rating</label>
-                                    <div class="rating-input" id="ratingInput">
-                                        <span class="rating-star" data-rating="1">★</span>
-                                        <span class="rating-star" data-rating="2">★</span>
-                                        <span class="rating-star" data-rating="3">★</span>
-                                        <span class="rating-star" data-rating="4">★</span>
-                                        <span class="rating-star" data-rating="5">★</span>
-                                    </div>
-                                </div>
-
-                                <div class="form-group">
-                                    <label for="reviewText">Your Review</label>
-                                    <textarea id="reviewText" name="review" required
-                                        placeholder="Share your experience..."></textarea>
-                                </div>
-
-                                <button type="submit" class="submit-btn" id="submitBtn">Submit Review</button>
-                            </form>
-                        </div>
-                    </div>
-
-
-
+            <div class="wrap room">
+                <figure data-reveal="photo"><img src="images/eve/salon.webp" srcset="images/eve/salon-s.webp 640w, images/eve/salon.webp 1200w" sizes="(min-width: 900px) 62vw, 100vw" width="1200" height="896" loading="lazy" alt="Inside the salon: lit pill-shaped mirrors, black and gold barber chairs and a crystal chandelier"></figure>
+                <div data-reveal>
+                    <h2>Gold chairs, good light, no rush</h2>
+                    <p class="lede">Samira founded the salon in 2010. Everyone who sits down gets the same thing: time to talk about what they want, then careful work until it looks right.</p>
+                    <a class="link" href="about.html">Meet Samira and Tima <svg class="icon" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></a>
                 </div>
             </div>
         </section>
 
-        <!-- to book an appointment  -->
-        <section class="section" style="background-color: var(--dark-blue); color: var(--white);">
-            <div class="container" style="text-align: center;">
-                <h2 style="color: var(--gold); font-size: 2.5rem; margin-bottom: 20px;">Ready to Transform Your Look?
-                </h2>
-                <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto 30px;">Book your appointment today and
-                    experience the Eve Beauty Salon & Spadifference.
-                    Our team is ready to help you achieve the look you've always wanted.</p>
-                <a href="services.html" class="btn">Explore Our Services</a>
+        <section class="section coal">
+            <div class="wrap">
+                <h2 data-reveal style="margin-bottom:clamp(28px,4vw,56px)">What we do</h2>
+                <div class="menu-list">
+                    <ul class="menu-rows">
+                        <li data-reveal><a href="services.html#hair"><img src="images/eve/colour-s.webp" alt="" loading="lazy"><b>Hair</b><small>Cuts, colour, highlights and perms</small><span class="price">from $20</span></a></li>
+                        <li data-reveal><a href="services.html#treatments"><img src="images/eve/conditioning-s.webp" alt="" loading="lazy"><b>Hair treatments</b><small>Keratin, protein and deep conditioning</small><span class="price">from $45</span></a></li>
+                        <li data-reveal><a href="services.html#eyebrows"><img src="images/eve/brows-s.webp" alt="" loading="lazy"><b>Brows and lashes</b><small>Threading, lamination and tinting</small><span class="price">from $15</span></a></li>
+                        <li data-reveal><a href="services.html#facial"><img src="images/eve/facial-s.webp" alt="" loading="lazy"><b>Facials</b><small>Classic and acne treatments</small><span class="price">from $70</span></a></li>
+                        <li data-reveal><a href="services.html#nails"><img src="images/eve/nails-black-s.webp" alt="" loading="lazy"><b>Nails and head spa</b><small>Shellac, overlays, refills and scalp care</small><span class="price">from $30</span></a></li>
+                        <li data-reveal><a href="services.html#waxing"><img src="images/eve/body-wax-s.webp" alt="" loading="lazy"><b>Waxing</b><small>Face and body</small><span class="price">from $35</span></a></li>
+                        <li data-reveal><a href="services.html#henna"><img src="images/eve/henna-s.webp" alt="" loading="lazy"><b>Henna and piercing</b><small>Natural henna and ear piercing</small><span class="price">from $35</span></a></li>
+                        <li data-reveal><a href="services.html#tattoo"><img src="images/eve/tattoo-s.webp" alt="" loading="lazy"><b>Tattoo and makeup</b><small>Custom tattoos and permanent makeup</small><span class="price">from $90</span></a></li>
+                    </ul>
+                    <div class="mirror menu-stage" aria-hidden="true"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap private">
+                <div class="mirror"><img src="images/eve/private-room.webp" loading="lazy" alt="Styling chairs facing three arched mirrors" style="object-position:34% 50%"></div>
+                <div data-reveal>
+                    <h2>A private room for women who wear the hijab</h2>
+                    <p class="lede">Have your cut, colour or treatment behind a closed door, away from the main floor. Ask for the private room when you book and it will be ready when you arrive.</p>
+                    <div class="btn-row">
+                        <a class="btn" href="https://wa.me/15068995120?text=Hello%20Samira%2C%20I%20would%20like%20to%20book%20the%20private%20room.">Ask on WhatsApp</a>
+                        <a class="btn btn-line" href="tel:+15068995120">Call (506) 899-5120</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="looks">
+            <div class="wrap looks-head">
+                <h2 data-reveal>Fresh from the chair</h2>
+                <a class="link" href="gallery.html">See the gallery <svg class="icon" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></a>
+            </div>
+            <ul>
+                <li data-reveal="photo"><a href="gallery.html"><img src="images/eve/long-blonde.webp" loading="lazy" alt="Long blonde balayage with loose waves"></a></li>
+                <li data-reveal="photo" style="--d:.1s"><a href="gallery.html"><img src="images/eve/mens-crop.webp" loading="lazy" alt="Men's textured crop with a skin fade"></a></li>
+                <li data-reveal="photo" style="--d:.2s"><a href="gallery.html"><img src="images/eve/bridal.webp" loading="lazy" alt="Bridal curls with a floral hair vine" style="object-position:40% 50%"></a></li>
+                <li data-reveal="photo" style="--d:.3s"><a href="gallery.html"><img src="images/eve/henna-2.webp" loading="lazy" alt="Henna trailing across a hand"></a></li>
+                <li data-reveal="photo" style="--d:.4s"><a href="gallery.html"><img src="images/eve/perm-boy.webp" loading="lazy" alt="Boy smiling with tight, defined curls"></a></li>
+            </ul>
+        </section>
+
+        <section class="section coal" id="reviews">
+            <div class="wrap">
+                <div class="reviews-head">
+                    <h2 data-reveal>What people say after</h2>
+                    <button class="btn btn-line" type="button" data-review>Write a review</button>
+                </div>
+                <div class="reviews-track" tabindex="0" aria-label="Client reviews" role="region"></div>
+                <div class="reviews-foot">
+                    <a class="link" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch">Rated 5 out of 5 on Fresha <svg class="icon" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></a>
+                    <div class="arrows">
+                        <button type="button" aria-label="Previous reviews"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></button>
+                        <button type="button" aria-label="More reviews"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <dialog class="sheet" id="review-dialog" aria-labelledby="review-title">
+            <button class="close-btn" type="button" data-close aria-label="Close"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#close"/></svg></button>
+            <h2 id="review-title">How was your visit?</h2>
+            <form class="form">
+                <fieldset class="field">
+                    <legend>Your rating</legend>
+                    <div class="rate">
+                        <input type="radio" name="rating" id="rate-5" value="5" required checked><label for="rate-5"><span class="visually-hidden">5 stars</span><svg class="icon" aria-hidden="true"><use href="images/icons.svg#star"/></svg></label>
+                        <input type="radio" name="rating" id="rate-4" value="4"><label for="rate-4"><span class="visually-hidden">4 stars</span><svg class="icon" aria-hidden="true"><use href="images/icons.svg#star"/></svg></label>
+                        <input type="radio" name="rating" id="rate-3" value="3"><label for="rate-3"><span class="visually-hidden">3 stars</span><svg class="icon" aria-hidden="true"><use href="images/icons.svg#star"/></svg></label>
+                        <input type="radio" name="rating" id="rate-2" value="2"><label for="rate-2"><span class="visually-hidden">2 stars</span><svg class="icon" aria-hidden="true"><use href="images/icons.svg#star"/></svg></label>
+                        <input type="radio" name="rating" id="rate-1" value="1"><label for="rate-1"><span class="visually-hidden">1 star</span><svg class="icon" aria-hidden="true"><use href="images/icons.svg#star"/></svg></label>
+                    </div>
+                </fieldset>
+                <div class="field"><label for="review-name">Your name</label><input id="review-name" name="name" maxlength="100" autocomplete="name" required></div>
+                <div class="field"><label for="review-text">Your review</label><textarea id="review-text" name="review" maxlength="1000" required></textarea></div>
+                <p class="form-note" role="status"></p>
+                <button class="btn" type="submit">Post review</button>
+            </form>
+        </dialog>
+
+        <!-- Gold band: the same on every page -->
+        <section class="visit">
+            <div class="wrap">
+                <h2 data-reveal>16 Waterloo Street</h2>
+                <div class="visit-grid">
+                    <dl>
+                        <div><dt data-hours>Hours</dt><dd>Monday to Saturday<br>10 AM to 7 PM</dd></div>
+                        <div><dt>Call or text</dt><dd><a href="tel:+15068995120">(506) 899-5120</a></dd></div>
+                        <div><dt>Find us</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=16+Waterloo+St+Moncton+NB+E1C+1A8">Moncton, NB E1C 1A8</a></dd></div>
+                    </dl>
+                    <div class="btn-row">
+                        <a class="btn" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book a visit</a>
+                        <a class="btn btn-line" href="contact.html">Contact</a>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-container">
-                <div class="footer-about">
-                    <div class="footer-logo">
-                        <img src="images/logo.png" alt="Eve Beauty Salon & SpaSalon Logo">
-                        <h2>Eve beauty Salon & Spa</h2>
-                    </div>
-                    <p>Providing premium hair and beauty services for men, women, and children.
-                        Our mission is to help you look and feel your absolute best.</p>
-                    <div class="social-links">
-                        <a href="https://wa.me/15068995120?text=Hello%20Samira%2C%20I%27m%20interested%20in%20your%20beauty%20services." 
-   target="_blank" 
-   class="whatsapp-link">
-  <i class="fab fa-whatsapp"></i></a>
-                        <a href="https://www.facebook.com/Samira.beauty.center"><i
-                                class="fab fa-facebook-f"></i></a>
-                        <a href="https://www.instagram.com/samira.beautician"><i class="fab fa-instagram"></i></a>
-
+    <!-- Footer: the same on every page -->
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/eve/mark.webp" alt="" width="128" height="128" loading="lazy">
+                    <p>Eve Beauty Salon & Spa. Hair and beauty for women, men and children in Moncton since 2010.</p>
+                    <div class="social">
+                        <a href="https://www.instagram.com/samira.beautician" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#instagram"/></svg></a>
+                        <a href="https://www.facebook.com/Samira.beauty.center" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#facebook"/></svg></a>
+                        <a href="https://wa.me/15068995120?text=Hello%20Samira%2C%20I%27m%20interested%20in%20your%20beauty%20services." aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#whatsapp"/></svg></a>
                     </div>
                 </div>
-                <div class="footer-links">
-                    <h3 class="footer-heading">Quick Links</h3>
+                <div>
+                    <h2>Explore</h2>
                     <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About Us</a></li>
                         <li><a href="services.html">Services</a></li>
                         <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
-                <div class="footer-links">
-                    <h3 class="footer-heading">Services</h3>
+                <div>
+                    <h2>Popular</h2>
                     <ul>
-                        <li><a href="services.html#hair">Hair Styling</a></li>
-                        <li><a href="services.html#treatments">Hair Treatments</a></li>
-                        <li><a href="services.html#facial">Facial Treatments</a></li>
-                        <li><a href="services.html#eyebrows">Eyebrow Services</a></li>
-                        <li><a href="services.html#waxing">Waxing & Threading</a></li>
-                        <li><a href="services.html#Tatoo">Permanent Makeup & Tatoo</a></li>
-                        <li><a href="services.html#nail">Nail Services</a></li>
+                        <li><a href="services.html#hair">Haircuts and colour</a></li>
+                        <li><a href="services.html#treatments">Keratin treatment</a></li>
+                        <li><a href="services.html#eyebrows">Brows and lashes</a></li>
+                        <li><a href="services.html#facial">Facials</a></li>
+                        <li><a href="services.html#packages">Bridal package</a></li>
                     </ul>
                 </div>
-                <div class="footer-hours">
-                    <h3 class="footer-heading">Opening Hours</h3>
-                    <p><span>Monday - Friday:</span> 10:00 AM - 7:00 PM</p>
-                    <p><span>Saturday:</span> 10:00 AM - 7:00 PM</p>
-                    <!-- <p><span>Sunday:</span> 11:00 AM - 5:00 PM</p> -->
-                    <p style="margin-top: 20px;"><i class="fas fa-phone"
-                            style="color: var(--gold); margin-right: 10px;"></i><a href="tel:+15068995120">+1 (506)
-                            899-5120</a></p>
-                    <p><i class="fas fa-envelope" style="color: var(--gold); margin-right: 10px;"></i> <a
-                            href="mailto:samira.goodarziii@gmail.com">samira.goodarziii@gmail.com</a></p>
+                <div>
+                    <h2>Visit</h2>
+                    <ul>
+                        <li><a href="https://www.google.com/maps/search/?api=1&query=16+Waterloo+St+Moncton+NB+E1C+1A8">16 Waterloo Street, Moncton</a></li>
+                        <li><a href="tel:+15068995120">(506) 899-5120</a></li>
+                        <li><a href="mailto:samira.goodarziii@gmail.com">samira.goodarziii@gmail.com</a></li>
+                    </ul>
+                    <p>Monday to Saturday, 10 AM to 7 PM</p>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Eve Beauty Salon & SpaSalon. All Rights Reserved. </p>
-            </div>
+            <p class="legal">© <span data-year>2026</span> Eve Beauty Salon & Spa</p>
         </div>
     </footer>
 
+    <!-- Phones only: call, WhatsApp and book stay under the thumb -->
+    <nav class="dock" aria-label="Quick contact">
+        <a href="tel:+15068995120"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#phone"/></svg>Call</a>
+        <a href="https://wa.me/15068995120?text=Hello%20Samira%2C%20I%27m%20interested%20in%20your%20beauty%20services."><svg class="icon" aria-hidden="true"><use href="images/icons.svg#whatsapp"/></svg>WhatsApp</a>
+        <a href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#calendar"/></svg>Book</a>
+    </nav>
 </body>
 
 </html>

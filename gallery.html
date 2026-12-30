@@ -1,342 +1,215 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gallery - Eve beauty Salon & Spa
-        Salon</title>
-    <meta name="description"
-        content="Browse our gallery of hairstyles, beauty treatments, and salon work. See the quality and creativity of our professional beauty services.">
-    <link rel="icon" href="images/logo.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Gallery of hair, brows, nails and henna | Eve Beauty Salon & Spa, Moncton</title>
+    <meta name="description" content="Photos of hair, men's and boys' cuts, brows, lashes, facials, nails and henna to help you pick a look, then book it at Eve Beauty Salon & Spa in Moncton.">
+    <meta name="theme-color" content="#080706">
+    <link rel="canonical" href="https://evebeautysalonandspa.com/gallery.html">
+    <meta property="og:title" content="Gallery | Eve Beauty Salon & Spa, Moncton">
+    <meta property="og:description" content="Hair, brows, skin, nails and henna. Find the look you want, then book it.">
+    <meta property="og:image" content="https://evebeautysalonandspa.com/images/eve/long-blonde.webp">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="images/eve/icon-180.png">
+    <link rel="apple-touch-icon" href="images/eve/icon-180.png">
+    <link rel="preload" href="fonts/belleza.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/gallery.css">
+    <script>document.documentElement.classList.add('js')</script>
+    <script src="js/site.js" defer></script>
+    <script src="js/gallery.js" defer></script>
 </head>
 
 <body>
-    <!-- Header -->
-    <header>
-        <div class="container header-container">
-            <div class="logo">
-                <img src="images/logo.png" alt="Eve Beauty Salon & SpaSalon Logo"> <!--this is for the logo-->
-                <h1>Eve beauty Salon & Spa</h1> <!-- this is the section i left for the company name -->
-            </div>
-            <nav>
-                <ul>
-                    <li><a href="index.html" >Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="services.html" >Services</a></li>
-                    <li><a href="gallery.html" class="active">Gallery</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                    <li class="color-animate"><a href="threading.html">House Of Threading</a></li>
+    <a class="skip" href="#main">Skip to content</a>
 
-                </ul>
-                <button class="mobile-menu-btn">
-                    <i class="fas fa-bars"></i>
-                </button>
+    <!-- Header: the same on every page. aria-current="page" marks the page you are on. -->
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="index.html" aria-label="Eve Beauty Salon & Spa, home">
+                <img src="images/eve/mark.webp" alt="" width="58" height="58">
+                <span><b>Eve</b><span>Beauty Salon & Spa</span></span>
+            </a>
+            <nav class="nav" aria-label="Main">
+                <a href="services.html">Services</a>
+                <a href="gallery.html" aria-current="page">Gallery</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a class="btn" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book</a>
             </nav>
+            <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
         </div>
     </header>
+    <div class="menu" id="menu">
+        <nav aria-label="Menu">
+            <ul>
+                <li style="--i:0"><a href="index.html">Home</a></li>
+                <li style="--i:1"><a href="services.html">Services</a></li>
+                <li style="--i:2"><a href="gallery.html" aria-current="page">Gallery</a></li>
+                <li style="--i:3"><a href="about.html">About</a></li>
+                <li style="--i:4"><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-foot">
+            <p data-hours>Open Monday to Saturday, 10 AM to 7 PM</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=16+Waterloo+St+Moncton+NB+E1C+1A8">16 Waterloo Street, Moncton</a>
+            <a href="tel:+15068995120">(506) 899-5120</a>
+        </div>
+    </div>
 
-    <!-- Main Content -->
-    <main>
-        <!-- Page Title -->
-        <section class="hero gallery-bg-img" style="padding: 80px 0;">
-            <div class="container">
-                <h2>Our Gallery</h2>
-                <p>Browse through our portfolio of beautiful transformations and salon work. Click on any image to see
-                    more details.</p>
+    <main id="main">
+        <section class="page-head gallery-head">
+            <div class="wrap">
+                <h1>Point at the one you&nbsp;like</h1>
+                <p class="lede">These are looks you can ask for. Open one to see it full size, then book it or bring it along to show Samira.</p>
             </div>
         </section>
 
-        <!-- Gallery Introduction -->
+        <section class="gallery" aria-label="Photos">
+            <div class="filters" role="group" aria-label="Show photos of">
+                <button type="button" data-filter="all" aria-pressed="true">All</button>
+                <button type="button" data-filter="hair" aria-pressed="false">Hair</button>
+                <button type="button" data-filter="men" aria-pressed="false">Men and boys</button>
+                <button type="button" data-filter="brows" aria-pressed="false">Brows and lashes</button>
+                <button type="button" data-filter="skin" aria-pressed="false">Skin</button>
+                <button type="button" data-filter="nails" aria-pressed="false">Nails</button>
+                <button type="button" data-filter="henna" aria-pressed="false">Henna and more</button>
+            </div>
+            <p class="visually-hidden" id="wall-status" role="status"></p>
+
+            <!-- To add a photo: copy a line, set its real width and height, a data-kind (the filter it belongs to) and a
+                 data-service (the section of services.html it links to). js/gallery.js finds a place for it.
+                 data-lead: may be shown large. data-small: kept small. data-whole: several pictures in one, so never cropped or tiny. -->
+            <ul class="wall">
+                <li data-reveal="photo" data-kind="hair" data-service="hair" data-lead><a href="images/eve/long-blonde.webp"><img src="images/eve/long-blonde.webp" width="560" height="650" alt="Back view of long hair fading from brown roots to blonde, in loose waves" style="object-position:50% 50%"><span>Long balayage with loose waves</span></a></li>
+                <li data-reveal="photo" data-kind="men" data-service="hair" data-lead><a href="images/eve/mens-cut.webp"><img src="images/eve/mens-cut.webp" srcset="images/eve/mens-cut-s.webp 640w, images/eve/mens-cut.webp 1400w" sizes="(min-width: 900px) 25vw, 50vw" width="1400" height="933" alt="Bearded man in a black cape having his hair combed back in low light" style="object-position:52% 40%"><span>Swept-back cut with faded sides</span></a></li>
+                <li data-reveal="photo" data-kind="nails" data-service="nails"><a href="images/eve/nails-red.webp"><img src="images/eve/nails-red.webp" srcset="images/eve/nails-red-s.webp 640w, images/eve/nails-red.webp 736w" sizes="(min-width: 900px) 25vw, 50vw" width="736" height="980" alt="Hand with glossy red nails, two of them pale pink with red and white hearts" style="object-position:45% 55%"><span>Red nails with little hearts</span></a></li>
+                <li data-reveal="photo" data-kind="brows" data-service="eyebrows" data-lead><a href="images/eve/threading.webp"><img src="images/eve/threading.webp" srcset="images/eve/threading-s.webp 640w, images/eve/threading.webp 1400w" sizes="(min-width: 900px) 25vw, 50vw" width="1400" height="1750" alt="Woman with her eyes closed while gloved hands thread her brow" style="object-position:50% 45%"><span>Brow threading</span></a></li>
+                <li data-reveal="photo" data-kind="men" data-service="hair"><a href="images/eve/perm-boy.webp"><img src="images/eve/perm-boy.webp" srcset="images/eve/perm-boy-s.webp 597w, images/eve/perm-boy.webp 736w" sizes="(min-width: 900px) 25vw, 50vw" width="736" height="1104" loading="lazy" alt="Smiling boy with a full head of tight dark curls" style="object-position:50% 30%"><span>Boy's full, springy curls</span></a></li>
+                <li data-reveal="photo" data-kind="hair" data-service="hair"><a href="images/eve/colour.webp"><img src="images/eve/colour.webp" srcset="images/eve/colour-s.webp 640w, images/eve/colour.webp 1200w" sizes="(min-width: 900px) 25vw, 50vw" width="1200" height="900" loading="lazy" alt="Back view of long blonde waves that turn pink at the ends" style="object-position:52% 50%"><span>Blonde with pink ends</span></a></li>
+                <li data-reveal="photo" data-kind="henna" data-service="henna"><a href="images/eve/henna-2.webp"><img src="images/eve/henna-2.webp" width="620" height="620" loading="lazy" alt="Hand with red nails and henna leaves and dots along each finger" style="object-position:45% 60%"><span>Henna leaves across the fingers</span></a></li>
+                <li data-reveal="photo" data-kind="brows" data-service="eyebrows"><a href="images/eve/lashes.webp"><img src="images/eve/lashes.webp" srcset="images/eve/lashes-s.webp 640w, images/eve/lashes.webp 1280w" sizes="(min-width: 900px) 25vw, 50vw" width="1280" height="720" loading="lazy" alt="Close view of a brown eye with thick, curled dark lashes under a neat brow" style="object-position:58% 50%"><span>Dark, curled lashes up close</span></a></li>
+                <li data-reveal="photo" data-kind="men" data-service="hair"><a href="images/eve/mens-crop.webp"><img src="images/eve/mens-crop.webp" srcset="images/eve/mens-crop-s.webp 640w, images/eve/mens-crop.webp 909w" sizes="(min-width: 900px) 25vw, 50vw" width="909" height="1199" loading="lazy" alt="Side view of a man with a short textured crop and a clean skin fade" style="object-position:50% 35%"><span>Textured crop with a skin fade</span></a></li>
+                <li data-reveal="photo" data-kind="nails" data-service="nails"><a href="images/eve/nails-white.webp"><img src="images/eve/nails-white.webp" srcset="images/eve/nails-white-s.webp 606w, images/eve/nails-white.webp 736w" sizes="(min-width: 900px) 25vw, 50vw" width="736" height="1080" loading="lazy" alt="Hand wearing gold rings, with square white nails painted with small blue leaves" style="object-position:50% 100%"><span>White nails with blue leaves</span></a></li>
+                <li data-reveal="photo" data-kind="hair" data-service="hair" data-whole><a href="images/eve/updos.webp"><img src="images/eve/updos.webp" srcset="images/eve/updos-s.webp 640w, images/eve/updos.webp 1024w" sizes="(min-width: 900px) 25vw, 50vw" width="1024" height="536" loading="lazy" alt="Three blonde styles side by side: a high bun, a half-up braid and a low braided updo" style="object-position:50% 50%"><span>Bun, braid and low updo</span></a></li>
+                <li data-reveal="photo" data-kind="henna" data-service="tattoo"><a href="images/eve/tattoo.webp"><img src="images/eve/tattoo.webp" srcset="images/eve/tattoo-s.webp 640w, images/eve/tattoo.webp 1400w" sizes="(min-width: 900px) 25vw, 50vw" width="1400" height="788" loading="lazy" alt="Gloved hands tattooing a detailed line drawing on a forearm" style="object-position:32% 50%"><span>Detailed forearm tattoo</span></a></li>
+                <li data-reveal="photo" data-kind="skin" data-service="facial"><a href="images/eve/facial.webp"><img src="images/eve/facial.webp" srcset="images/eve/facial-s.webp 640w, images/eve/facial.webp 1024w" sizes="(min-width: 900px) 25vw, 50vw" width="1024" height="575" loading="lazy" alt="Grey clay mask being brushed onto a woman's cheek, her hair wrapped in a towel" style="object-position:58% 50%"><span>Clay mask facial</span></a></li>
+                <li data-reveal="photo" data-kind="hair" data-service="hair"><a href="images/eve/layers.webp"><img src="images/eve/layers.webp" width="560" height="650" loading="lazy" alt="Woman with long brown layers and soft curtain bangs, wearing hoop earrings" style="object-position:50% 35%"><span>Long layers with curtain bangs</span></a></li>
+                <li data-reveal="photo" data-kind="nails" data-service="nails"><a href="images/eve/nails-black.webp"><img src="images/eve/nails-black.webp" width="564" height="846" loading="lazy" alt="Two hands with almond nails, some matte black, some pale with thin black sprigs" style="object-position:50% 55%"><span>Matte black and painted sprigs</span></a></li>
+                <li data-reveal="photo" data-kind="men" data-service="hair"><a href="images/eve/mens-classic.webp"><img src="images/eve/mens-classic.webp" width="624" height="500" loading="lazy" alt="Bearded man with a sharp side part while scissors and a comb finish the back" style="object-position:35% 50%"><span>Classic side part and beard</span></a></li>
+                <li data-reveal="photo" data-kind="hair" data-service="packages" data-lead><a href="images/eve/bridal.webp"><img src="images/eve/bridal.webp" srcset="images/eve/bridal-s.webp 640w, images/eve/bridal.webp 1400w" sizes="(min-width: 900px) 25vw, 50vw" width="1400" height="933" loading="lazy" alt="Dark curls pinned half up with a vine of small white flowers" style="object-position:30% 50%"><span>Bridal curls with a hair vine</span></a></li>
+                <li data-reveal="photo" data-kind="henna" data-service="henna"><a href="images/eve/piercing.webp"><img src="images/eve/piercing.webp" srcset="images/eve/piercing-s.webp 640w, images/eve/piercing.webp 1024w" sizes="(min-width: 900px) 25vw, 50vw" width="1024" height="1280" loading="lazy" alt="Ear with a row of small crystal studs, a butterfly and a sparkling hoop" style="object-position:50% 50%"><span>Stacked ear piercings</span></a></li>
+                <li data-reveal="photo" data-kind="men" data-service="hair"><a href="images/eve/boy-cut.webp"><img src="images/eve/boy-cut.webp" width="600" height="600" loading="lazy" alt="Boy with spiky blond hair on top and short faded sides" style="object-position:50% 40%"><span>Boy's spiky top, faded sides</span></a></li>
+                <li data-reveal="photo" data-kind="skin" data-service="facial" data-lead><a href="images/eve/facial-glow.webp"><img src="images/eve/facial-glow.webp" srcset="images/eve/facial-glow-s.webp 640w, images/eve/facial-glow.webp 1400w" sizes="(min-width: 900px) 25vw, 50vw" width="1400" height="934" loading="lazy" alt="Woman resting with her eyes closed while a pink mask is brushed on" style="object-position:45% 45%"><span>Soft pink facial mask</span></a></li>
+                <li data-reveal="photo" data-kind="nails" data-service="nails"><a href="images/eve/nails-violet.webp"><img src="images/eve/nails-violet.webp" width="474" height="842" loading="lazy" alt="Close view of violet nails, two of them painted with gold and white leaves" style="object-position:50% 55%"><span>Violet nails with gold leaves</span></a></li>
+                <li data-reveal="photo" data-kind="hair" data-service="hair"><a href="images/eve/perm.webp"><img src="images/eve/perm.webp" srcset="images/eve/perm-s.webp 640w, images/eve/perm.webp 850w" sizes="(min-width: 900px) 25vw, 50vw" width="850" height="850" loading="lazy" alt="Back view of long highlighted hair in defined spiral curls" style="object-position:50% 65%"><span>Long spiral perm</span></a></li>
+                <li data-reveal="photo" data-kind="brows" data-service="eyebrows"><a href="images/eve/brows.webp"><img src="images/eve/brows.webp" srcset="images/eve/brows-s.webp 640w, images/eve/brows.webp 1000w" sizes="(min-width: 900px) 25vw, 50vw" width="1000" height="667" loading="lazy" alt="Woman with green eyes and full brows brushed neatly upward" style="object-position:42% 45%"><span>Brushed-up, laminated brows</span></a></li>
+                <li data-reveal="photo" data-kind="henna" data-service="henna"><a href="images/eve/henna.webp"><img src="images/eve/henna.webp" width="496" height="620" loading="lazy" alt="Back of a hand with a peacock feather drawn in henna, resting on blue jeans" style="object-position:50% 45%"><span>Small henna peacock feather</span></a></li>
+                <li data-reveal="photo" data-kind="men" data-service="hair"><a href="images/eve/perm-men.webp"><img src="images/eve/perm-men.webp" width="474" height="842" loading="lazy" alt="Young man in profile with loose dark curls on top" style="object-position:50% 40%"><span>Men's perm with loose curls</span></a></li>
+                <li data-reveal="photo" data-kind="skin" data-service="facial" data-small><a href="images/eve/acne.webp"><img src="images/eve/acne.webp" srcset="images/eve/acne-s.webp 640w, images/eve/acne.webp 1000w" sizes="(min-width: 900px) 25vw, 50vw" width="1000" height="550" loading="lazy" alt="Skin tool being used on a woman's chin during an acne treatment" style="object-position:45% 50%"><span>Acne treatment facial</span></a></li>
+                <li data-reveal="photo" data-kind="hair" data-service="treatments" data-whole><a href="images/eve/keratin-2.webp"><img src="images/eve/keratin-2.webp" srcset="images/eve/keratin-2-s.webp 640w, images/eve/keratin-2.webp 800w" sizes="(min-width: 900px) 25vw, 50vw" width="800" height="595" loading="lazy" alt="Two back views of long brown hair, wavy before and smooth and straight after" style="object-position:50% 50%"><span>Keratin, before and after</span></a></li>
+                <li data-reveal="photo" data-kind="brows" data-service="eyebrows"><a href="images/eve/tinting.webp"><img src="images/eve/tinting.webp" width="604" height="409" loading="lazy" alt="Woman lying back with pads under her eyes while tint is brushed on her lashes" style="object-position:48% 60%"><span>Lash tinting</span></a></li>
+            </ul>
+        </section>
+
         <section class="section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Beauty Transformations</h2>
-                </div>
-                <p style="text-align: center; max-width: 800px; margin: 0 auto 50px;">
-                    Our gallery showcases the skill and artistry of our talented team.
-                    From stunning hair transformations to beautiful makeup applications,
-                    these images represent our commitment to excellence in beauty services.</p>
-
-                <!-- Gallery Grid -->
-                <div class="gallery-grid">
-                    <!-- Gallery Item 1 -->
-                    <div class="gallery-item">
-                        <img src="images/placeholders/gallery1.jpg" alt="Hair Coloring Transformation">
-                        <div class="gallery-item-overlay">
-                            <h3>Hair Coloring Transformation</h3>
-                            <p>A stunning balayage technique that creates natural-looking, sun-kissed highlights. </p>
-                            <p><strong>Services:</strong> Balayage, Haircut, Blow Dry Styling</p>
-                            <p><strong>Stylist:</strong> Isabella Martinez</p>
-                        </div>
-                    </div>
-
-                    <!-- Gallery Item 2 -->
-                    <div class="gallery-item">
-                        <img src="images/placeholders/gallery2-min.jpg" alt="Elegant Updo">
-                        <div class="gallery-item-overlay">
-                            <h3>Elegant Updo</h3>
-                            <p>A sophisticated updo created for a wedding guest. </p>
-                            <p><strong>Services:</strong> Special Occasion Styling</p>
-                            <p><strong>Stylist:</strong> David Chen</p>
-                        </div>
-                    </div>
-
-                    <!-- Gallery Item 3 -->
-                    <div class="gallery-item">
-                        <img src="images/placeholders/Keratin Treatment Results.jpg" alt="Keratin Treatment Results">
-                        <div class="gallery-item-overlay">
-                            <h3>Keratin Treatment Results</h3>
-                            <p>Before and after of our premium keratin treatment. </p>
-                            <p><strong>Services:</strong> Keratin Treatment, Trim</p>
-                            <p><strong>Stylist:</strong> Isabella Martinez</p>
-                        </div>
-                    </div>
-
-                    <!-- Gallery Item 4 -->
-                    <div class="gallery-item">
-                        <img src="images/placeholders/Men's Modern Cut.avif" alt="Men's Modern Cut">
-                        <div class="gallery-item-overlay">
-                            <h3>Men's Modern Cut</h3>
-                            <p>A contemporary men's cut featuring clean lines and textured top. </p>
-                            <p><strong>Services:</strong> Men's Haircut, Styling</p>
-                            <p><strong>Stylist:</strong> David Chen</p>
-                        </div>
-                    </div>
-
-                    <!-- Gallery Item 5 -->
-                    <div class="gallery-item">
-                        <img src="images/placeholders/Eyebrow Transformation.jpg" alt="Eyebrow Transformation">
-                        <div class="gallery-item-overlay">
-                            <h3>Eyebrow Transformation</h3>
-                            <p>Precision threading and tinting to create perfectly shaped brows that frame the face.
-                            </p>
-                            <p><strong>Services:</strong> Eyebrow Threading, Tinting</p>
-                            <p><strong>Stylist:</strong> Sophia Williams</p>
-                        </div>
-                    </div>
-
-                    <!-- Gallery Item 6 -->
-                    <div class="gallery-item">
-                        <img src="images/placeholders/Bridal Hair and Makeup.jpg" alt="Bridal Hair and Makeup">
-                        <div class="gallery-item-overlay">
-                            <h3>Bridal Hair and Makeup</h3>
-                            <p>Complete bridal look featuring romantic, loose curls and natural-looking makeup that
-                                enhances the bride's features while ensuring she looks timeless in photos.</p>
-                            <p><strong>Services:</strong> Bridal Package</p>
-                            <p><strong>Stylists:</strong> Isabella Martinez & Sophia Williams</p>
-                        </div>
-                    </div>
-
-                    <!-- Gallery Item 7 -->
-                    <div class="gallery-item">
-                        <img src="images/placeholders/Facial Treatment.jpg" alt="Facial Treatment">
-                        <div class="gallery-item-overlay">
-                            <h3>Facial Treatment</h3>
-                            <p>Results of our signature facial treatment. </p>
-                            <p><strong>Services:</strong> Anti-Aging Facial</p>
-                            <p><strong>Esthetician:</strong> Sophia Williams</p>
-                        </div>
-                    </div>
-
-                    <!-- Gallery Item 8 -->
-                    <div class="gallery-item">
-                        <img src="images/placeholders/Perm and Styling-min.png" alt="Perm and Styling">
-                        <div class="gallery-item-overlay">
-                            <h3>Perm and Styling</h3>
-                            <p>Modern perm technique that creates natural-looking waves.</p>
-                            <p><strong>Services:</strong> Perm, Haircut, Styling</p>
-                            <p><strong>Stylist:</strong> David Chen</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Gallery Modal -->
-                <div class="gallery-modal">
-                    <div class="gallery-modal-content">
-                        <button class="gallery-modal-close">&times;</button>
-                        <img src="" alt="Gallery Image">
-                        <div class="gallery-modal-desc"></div>
-                    </div>
-                </div>
+            <div class="wrap insta" data-reveal>
+                <h2>There is more on&nbsp;Instagram</h2>
+                <p class="lede">Save the photos you like and show them when you sit down. It is the quickest way to explain a cut or a colour.</p>
+                <a class="btn btn-line" href="https://www.instagram.com/samira.beautician"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#instagram"/></svg>samira.beautician</a>
             </div>
         </section>
 
-        <!-- Categories Section -->
-        <section class="section" style="background-color: var(--light-gray);">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Browse by Category</h2>
+        <dialog class="viewer" aria-label="Photo, full screen">
+            <div class="viewer-track" tabindex="-1"></div>
+            <p class="viewer-count"></p>
+            <button class="close-btn" type="button" data-close autofocus aria-label="Close photo"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#close"/></svg></button>
+            <div class="viewer-bar">
+                <div aria-live="polite">
+                    <h2></h2>
+                    <a class="link" href="services.html"><span></span> <svg class="icon" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></a>
                 </div>
-                <div class="gallery-category-head">
-                    <div>
-                        <a href="#" style="text-decoration: none; color: inherit;">
-                            <div class="gallery-category">
-                                <i class="fas fa-cut" style="font-size: 3rem; color: var(--gold);"></i>
-                            </div>
-                            <h3 style="color: var(--dark-blue); margin-bottom: 10px;">Hair Styling</h3>
-                        </a>
-                    </div>
-                    <div>
-                        <a href="#" style="text-decoration: none; color: inherit;">
-                            <div class="gallery-category">
-                                <i class="fas fa-spa" style="font-size: 3rem; color: var(--gold);"></i>
-                            </div>
-                            <h3 style="color: var(--dark-blue); margin-bottom: 10px;">Hair Treatments</h3>
-                        </a>
-                    </div>
-                    <div>
-                        <a href="#" style="text-decoration: none; color: inherit;">
-                            <div class="gallery-category">
-                                <i class="fas fa-smile" style="font-size: 3rem; color: var(--gold);"></i>
-                            </div>
-                            <h3 style="color: var(--dark-blue); margin-bottom: 10px;">Facial Treatments</h3>
-                        </a>
-                    </div>
-                    <div>
-                        <a href="#" style="text-decoration: none; color: inherit;">
-                            <div class="gallery-category">
-                                <i class="fas fa-eye" style="font-size: 3rem; color: var(--gold);"></i>
-                            </div>
-                            <h3 style="color: var(--dark-blue); margin-bottom: 10px;">Eyebrow Services</h3>
-                        </a>
-                    </div>
+                <div class="viewer-nav">
+                    <button type="button" data-step="-1" aria-label="Previous photo"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></button>
+                    <button type="button" data-step="1" aria-label="Next photo"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></button>
                 </div>
+                <a class="btn" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book a visit</a>
             </div>
-        </section>
+        </dialog>
 
-        <!-- Instagram Feed Section -->
-        <section class="section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Follow Us on Instagram</h2>
-                </div>
-                <p style="text-align: center; max-width: 800px; margin: 0 auto 50px;">Stay updated with our latest work,
-                    behind-the-scenes moments, and beauty tips by following us on Instagram <a href="#"
-                        style="color: var(--dark-blue); font-weight: 600;"><b><a style="color: black; "
-                                href="https://www.instagram.com/samira.beautician">@samira.beautician</a></b></p>
-
-                <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px;">
-                    <div class="gallery-follow-img">
-                        <a style="color: black; text-decoration: none;"
-                            href="https://www.instagram.com/samira.beautician/">
-                            <img src="images/placeholders/follow1.jpg" alt="Instagram Post"
-                                class="gallery-follow-img-sect"></a>
-                    </div>
-                    <div class="gallery-follow-img">
-                        <a style="color: black; text-decoration: none;"
-                            href="https://www.instagram.com/samira.beautician/">
-                            <img src="images/placeholders/follow2.jpg" alt="Instagram Post"
-                                class="gallery-follow-img-sect"></a>
-                    </div>
-                    <div class="gallery-follow-img">
-                        <a style="color: black; text-decoration: none;"
-                            href="https://www.instagram.com/samira.beautician/">
-                            <img src="images/placeholders/follow 3.png" alt="Instagram Post"
-                                class="gallery-follow-img-sect"></a>
-                    </div>
-                    <div class="gallery-follow-img">
-                        <a style="color: black; text-decoration: none;"
-                            href="https://www.instagram.com/samira.beautician/">
-                            <img src="images/placeholders/follow4.jpg" alt="Instagram Post"
-                                class="gallery-follow-img-sect"> </a>
-                    </div>
-                    <div class="gallery-follow-img">
-                        <a style="color: black; text-decoration: none;"
-                            href="https://www.instagram.com/samira.beautician/">
-                            <img src="images/placeholders/follow5.jpg" alt="Instagram Post"
-                                class="gallery-follow-img-sect"></a>
+        <!-- Gold band: the same on every page -->
+        <section class="visit">
+            <div class="wrap">
+                <h2 data-reveal>16 Waterloo Street</h2>
+                <div class="visit-grid">
+                    <dl>
+                        <div><dt data-hours>Hours</dt><dd>Monday to Saturday<br>10 AM to 7 PM</dd></div>
+                        <div><dt>Call or text</dt><dd><a href="tel:+15068995120">(506) 899-5120</a></dd></div>
+                        <div><dt>Find us</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=16+Waterloo+St+Moncton+NB+E1C+1A8">Moncton, NB E1C 1A8</a></dd></div>
+                    </dl>
+                    <div class="btn-row">
+                        <a class="btn" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book a visit</a>
+                        <a class="btn btn-line" href="contact.html">Contact</a>
                     </div>
                 </div>
-
-                <div style="text-align: center; margin-top: 30px;">
-                    <a style="color: black; text-decoration: none;" href="https://www.instagram.com/samira.beautician/"
-                        class="btn"> Follow Us</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Call to Action Section -->
-        <section class="section" style="background-color: var(--dark-blue); color: var(--white);">
-            <div class="container" style="text-align: center;">
-                <h2 style="color: var(--rose-gold); font-size: 2.5rem; margin-bottom: 20px;">Ready for Your
-                    Transformation?</h2>
-                <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto 30px;">Book your appointment today and let
-                    our talented team help you achieve the look you've always wanted.</p>
-                <a href="https://www.fresha.com/a/kingsman-moncton-154-humphrey-street-j0wposot/all-offer?venue=true"
-                    class="btn"
-                    style="background-color: var(--dark-blue); color: var(--white); border-color: var(--dark-blue);">Book
-                    an Appointment</a>
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-container">
-                <div class="footer-about">
-                    <div class="footer-logo">
-                        <img src="images/logo.png" alt="Eve beauty Salon & Spa
-                         Salon Logo">
-                        <h4>Eve beauty Salon & Spa</h4>
-                    </div>
-                    <p>Providing premium hair and beauty services for men, women, and children. Our mission is to help
-                        you look and feel your absolute best.</p>
-                    <div class="social-links">
-                        <a href="https://wa.me/15068995120?text=Hello%20Samira%2C%20I%27m%20interested%20in%20your%20beauty%20services." 
-   target="_blank" 
-   class="whatsapp-link">
-  <i class="fab fa-whatsapp"></i></a>
-                        <a href="https://www.facebook.com/Samira.beauty.center"><i
-                                class="fab fa-facebook-f"></i></a>
-                        <a href="https://www.instagram.com/samira.beautician"><i class="fab fa-instagram"></i></a>
-
+    <!-- Footer: the same on every page -->
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/eve/mark.webp" alt="" width="128" height="128" loading="lazy">
+                    <p>Eve Beauty Salon & Spa. Hair and beauty for women, men and children in Moncton since 2010.</p>
+                    <div class="social">
+                        <a href="https://www.instagram.com/samira.beautician" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#instagram"/></svg></a>
+                        <a href="https://www.facebook.com/Samira.beauty.center" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#facebook"/></svg></a>
+                        <a href="https://wa.me/15068995120?text=Hello%20Samira%2C%20I%27m%20interested%20in%20your%20beauty%20services." aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#whatsapp"/></svg></a>
                     </div>
                 </div>
-                <div class="footer-links">
-                    <h3 class="footer-heading">Quick Links</h3>
+                <div>
+                    <h2>Explore</h2>
                     <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About Us</a></li>
                         <li><a href="services.html">Services</a></li>
                         <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
-                <div class="footer-links">
-                    <h3 class="footer-heading">Services</h3>
+                <div>
+                    <h2>Popular</h2>
                     <ul>
-                        <li><a href="services.html#hair">Hair Styling</a></li>
-                        <li><a href="services.html#treatments">Hair Treatments</a></li>
-                        <li><a href="services.html#facial">Facial Treatments</a></li>
-                        <li><a href="services.html#eyebrows">Eyebrow Services</a></li>
-                        <li><a href="services.html#waxing">Waxing & Threading</a></li>
+                        <li><a href="services.html#hair">Haircuts and colour</a></li>
+                        <li><a href="services.html#treatments">Keratin treatment</a></li>
+                        <li><a href="services.html#eyebrows">Brows and lashes</a></li>
+                        <li><a href="services.html#facial">Facials</a></li>
+                        <li><a href="services.html#packages">Bridal package</a></li>
                     </ul>
                 </div>
-                <div class="footer-hours">
-                    <h3 class="footer-heading">Opening Hours</h3>
-                    <p><span>Monday - Friday:</span> 10:00 AM - 7:00 PM</p>
-                    <p><span>Saturday:</span> 10:00 AM - 7:00 PM</p>
-                    <!-- <p><span>Sunday:</span> 11:00 AM - 5:00 PM</p> -->
-                    <p style="margin-top: 20px;"><i class="fas fa-phone"
-                            style="color: var(--gold); margin-right: 10px;"></i><a href="tel:+15068995120">+1 (506)
-                            899-5120</a></p>
-                    <p><i class="fas fa-envelope" style="color: var(--gold); margin-right: 10px;"></i> <a
-                            href="mailto:samira.goodarziii@gmail.com">samira.goodarziii@gmail.com</a></p>
+                <div>
+                    <h2>Visit</h2>
+                    <ul>
+                        <li><a href="https://www.google.com/maps/search/?api=1&query=16+Waterloo+St+Moncton+NB+E1C+1A8">16 Waterloo Street, Moncton</a></li>
+                        <li><a href="tel:+15068995120">(506) 899-5120</a></li>
+                        <li><a href="mailto:samira.goodarziii@gmail.com">samira.goodarziii@gmail.com</a></li>
+                    </ul>
+                    <p>Monday to Saturday, 10 AM to 7 PM</p>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Eve beauty Salon & Spa
-                    Salon. All Rights Reserved.</p>
-            </div>
+            <p class="legal">© <span data-year>2026</span> Eve Beauty Salon & Spa</p>
         </div>
     </footer>
+
+    <!-- Phones only: call, WhatsApp and book stay under the thumb -->
+    <nav class="dock" aria-label="Quick contact">
+        <a href="tel:+15068995120"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#phone"/></svg>Call</a>
+        <a href="https://wa.me/15068995120?text=Hello%20Samira%2C%20I%27m%20interested%20in%20your%20beauty%20services."><svg class="icon" aria-hidden="true"><use href="images/icons.svg#whatsapp"/></svg>WhatsApp</a>
+        <a href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#calendar"/></svg>Book</a>
+    </nav>
 </body>
 
 </html>

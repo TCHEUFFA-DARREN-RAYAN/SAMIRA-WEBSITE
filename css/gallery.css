@@ -1,0 +1,134 @@
+/* Gallery page only */
+.gallery-head { padding-top: calc(var(--header) + clamp(22px, 2.6vw, 44px)); padding-bottom: clamp(10px, 1.1vw, 18px); }
+@media (min-width: 1000px) {
+  .gallery-head .wrap { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(40px, 5vw, 96px); align-items: end; }
+  .gallery-head .lede { margin: 0 0 6px; }
+}
+
+/* The header and the filters under it read as one solid bar */
+.site-header.is-solid::before { background: var(--black); }
+
+/* Filters stay under the header while the photos scroll. Without JavaScript they are not shown. */
+.filters { display: none; }
+.js .filters {
+  position: sticky; top: var(--header); z-index: 20; display: flex; overflow-x: auto; scrollbar-width: none;
+  --pad: 13px; padding-inline: calc(var(--gutter) - var(--pad)); background: var(--black);
+}
+.filters::-webkit-scrollbar { display: none; }
+.filters button {
+  position: relative; flex: none; min-height: 58px; padding: 0 var(--pad); border: 0; background: none; cursor: pointer;
+  font: 400 1.25rem/1 var(--display); color: var(--sand); white-space: nowrap; transition: color .3s;
+}
+.filters button::after {
+  content: ""; position: absolute; left: var(--pad); right: var(--pad); bottom: 10px; height: 1.5px; background: var(--gold);
+  transform: scaleX(0); transform-origin: right; transition: transform .45s var(--ease);
+}
+.filters button[aria-pressed="true"] { color: var(--gold); }
+.filters button[aria-pressed="true"]::after { transform: scaleX(1); transform-origin: left; }
+.filters button:focus-visible { outline-offset: -4px; }
+@media (hover: hover) { .filters button:hover { color: var(--gold-light); } }
+@media (min-width: 900px) {
+  .js .filters { --pad: clamp(14px, 1.5vw, 23px); padding-inline: calc(max(var(--gutter), (100% - var(--wide)) / 2) - var(--pad)); }
+  .filters button { min-height: 64px; font-size: 1.35rem; }
+  .filters button::after { bottom: 12px; }
+}
+
+/* The photos, edge to edge. js/gallery.js works out the mosaic and then adds .is-set;
+   the plain columns below are what shows without JavaScript. */
+.wall { --gap: 6px; max-width: 2400px; margin-inline: auto; columns: 2; column-gap: var(--gap); }
+.wall li { position: relative; overflow: hidden; margin-bottom: var(--gap); break-inside: avoid; background: var(--soot); }
+.wall a { position: relative; display: block; height: 100%; overflow: hidden; cursor: zoom-in; }
+.wall img { width: 100%; }
+.wall span {
+  position: absolute; inset: auto 0 0; padding: 64px 18px 16px; font: 400 1.2rem/1.2 var(--display); color: var(--cream);
+  background: linear-gradient(transparent, rgb(8 7 6 / .84)); opacity: 0; pointer-events: none; transition: opacity .4s;
+}
+.wall a:focus-visible { outline-offset: -5px; outline-width: 3px; border-radius: 0; }
+.wall a:focus-visible span { opacity: 1; }
+@media (hover: hover) {
+  .wall a:hover span { opacity: 1; }
+  .wall .is-in a:hover img { transform: scale(1.035); }
+}
+.wall.is-set { position: relative; columns: auto; transition: opacity .2s; }
+.wall.is-set li { position: absolute; margin: 0; }
+.wall.is-set img { height: 100%; object-fit: cover; }
+.wall.is-away { opacity: 0; }
+/* Hidden for the instant before the mosaic is ready; shows anyway if the script never arrives */
+.js .wall:not(.is-set) { animation: wall-wait 2s step-end; }
+@keyframes wall-wait { from { visibility: hidden; } }
+.js .wall [data-reveal="photo"] > * { transition-duration: .85s; }
+.js .wall [data-reveal="photo"] a img { transition-duration: 1s; }
+.js .wall .is-in a img { transition-delay: 0s; }
+@media (min-width: 900px) { .wall { --gap: 10px; columns: 4; } }
+
+/* Filtering: each photo glides to its new place, the rest fade */
+.is-filtering .filters { view-transition-name: filters; }
+.is-filtering .wall, .is-filtering .wall * { transition: none !important; }
+.is-filtering::view-transition-group(*) { animation-duration: .6s; animation-timing-function: var(--ease); }
+.is-filtering::view-transition-group(site-header), .is-filtering::view-transition-group(filters), .is-filtering::view-transition-group(dock) { z-index: 3; }
+.is-filtering::view-transition-old(*):only-child { animation: page-out .22s ease-out both; }
+.is-filtering::view-transition-new(*):only-child { animation: look-in .5s .14s var(--ease) both; }
+.is-filtering::view-transition-old(root) { animation: page-out .25s ease-out both; }
+.is-filtering::view-transition-new(root) { animation: look-fade .4s both; }
+@keyframes look-in { from { opacity: 0; transform: scale(.9); } }
+@keyframes look-fade { from { opacity: 0; } }
+
+/* Instagram */
+.insta { display: grid; gap: 18px; }
+.insta .btn { justify-self: start; }
+@media (min-width: 700px) { .insta { grid-template-columns: 1fr auto; gap: 14px 40px; } .insta .btn { grid-area: 1 / 2 / span 2; align-self: center; } }
+@media (min-width: 1100px) { .insta .btn { grid-area: auto; } .insta { grid-template-columns: auto minmax(0, 1fr) auto; gap: clamp(36px, 4.4vw, 84px); align-items: center; } }
+
+/* One photo, full screen */
+.is-viewing { overflow: hidden; scrollbar-gutter: stable; }
+.viewer {
+  position: fixed; inset: 0; width: 100%; max-width: none; height: 100dvh; max-height: none; margin: 0; overflow: hidden;
+  background: var(--black); color: var(--sand); opacity: 0;
+  transition: opacity .28s, display .28s allow-discrete, overlay .28s allow-discrete;
+}
+.viewer[open] { display: grid; grid-template-rows: minmax(0, 1fr) auto; opacity: 1; }
+@starting-style { .viewer[open] { opacity: 0; } }
+.viewer::backdrop { background: none; backdrop-filter: none; }
+.viewer-track { display: flex; min-width: 0; overflow-x: auto; overscroll-behavior: contain; scroll-snap-type: x mandatory; scrollbar-width: none; outline: 0; }
+.viewer-track::-webkit-scrollbar { display: none; }
+.viewer-slide { flex: 0 0 100%; min-width: 0; padding: 70px 14px 6px; scroll-snap-align: center; scroll-snap-stop: always; }
+.viewer-slide div { width: 100%; height: 100%; display: grid; place-items: center; container-type: size; }
+/* As large as the screen allows, never larger than the photo itself */
+.viewer-slide img { width: min(100cqw, 100cqh * var(--ratio), var(--width)); height: auto; aspect-ratio: var(--ratio); object-fit: cover; background: var(--soot) center / cover no-repeat; -webkit-user-drag: none; }
+.viewer-count { position: absolute; top: 28px; left: var(--gutter); }
+.viewer .close-btn { top: 16px; right: calc(var(--gutter) - 12px); }
+.viewer .close-btn .icon { width: 28px; height: 28px; }
+.viewer-bar {
+  display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; align-items: center;
+  padding: 12px var(--gutter) calc(18px + env(safe-area-inset-bottom));
+}
+.viewer-bar > :first-child { grid-column: 1 / -1; }
+.viewer-bar h2 { font-size: 1.4rem; line-height: 1.2; letter-spacing: 0; }
+.viewer-bar .link { min-height: 44px; }
+.viewer-nav { display: flex; gap: 10px; }
+.viewer-nav button {
+  width: 54px; height: 54px; display: grid; place-items: center; border: 1.5px solid var(--gold); border-radius: 50%;
+  background: none; color: var(--gold); cursor: pointer; transition: background-color .3s, color .3s, opacity .3s;
+}
+.viewer-nav button:first-child .icon { transform: scaleX(-1); }
+.viewer-nav button[aria-disabled="true"] { opacity: .3; cursor: default; }
+@media (hover: hover) {
+  .viewer-nav button:not([aria-disabled="true"]):hover { background: var(--gold); color: var(--black); }
+  .viewer .close-btn:hover { color: var(--gold-light); }
+}
+@media (min-width: 700px) {
+  .viewer-slide { padding: 28px 96px 10px; }
+  .viewer-bar { grid-template-columns: 1fr auto auto; gap: 24px; padding-block: 14px 28px; }
+  .viewer-bar > :first-child { grid-column: auto; }
+  .viewer-bar h2 { font-size: 1.7rem; }
+}
+@media (max-height: 520px) { .viewer-slide { padding-top: 12px; } .viewer-bar { padding-block: 4px 12px; } .viewer-bar h2 { font-size: 1.3rem; } }
+
+/* Opening: the photo you touched grows into the full-screen one */
+.is-opening .viewer { transition: none; view-transition-name: viewer; }
+.is-opening::view-transition-group(*) { animation-duration: .5s; animation-timing-function: var(--ease); }
+.is-opening::view-transition-group(viewer) { z-index: 4; }
+.is-opening::view-transition-group(look) { z-index: 5; }
+.is-opening::view-transition-old(look), .is-opening::view-transition-new(look) { width: 100%; height: 100%; object-fit: cover; }
+.is-opening::view-transition-new(viewer) { animation: look-fade .35s both; }
+.is-opening::view-transition-old(root), .is-opening::view-transition-new(root) { animation: none; }

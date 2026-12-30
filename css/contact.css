@@ -1,0 +1,126 @@
+/* Contact page only */
+
+/* First screen: every way to reach the salon on one side, today's hours and the map on the other */
+.reach { padding-top: calc(var(--header) + clamp(16px, 2.4vw, 44px)); }
+.reach .wrap { display: grid; gap: 16px; }
+.reach h1 { font-size: clamp(1.9rem, 8.6vw, 2.25rem); }
+.ways { display: grid; }
+.ways a { display: grid; grid-template-columns: 28px 1fr; align-content: center; align-items: center; gap: 0 14px; padding: 9px 0; border-bottom: 1px solid var(--line); text-decoration: none; transition: background-color .3s; }
+.ways .icon { grid-row: span 2; width: 25px; height: 25px; color: var(--gold); }
+.ways b { font: 400 1.35rem/1.2 var(--display); color: var(--cream); transition: color .3s; }
+.ways span { font-size: 1rem; line-height: 1.4; }
+.ways .call { margin-inline: calc(-1 * var(--gutter)); padding: 14px var(--gutter); background: var(--gold); border: 0; color: var(--black); }
+.ways .call .icon, .ways .call b { color: var(--black); }
+.ways .call b { font-size: clamp(1.9rem, 7.6vw, 2.25rem); line-height: 1.1; white-space: nowrap; }
+.ways .call span { font-weight: 500; }
+.ways .call:active { background: var(--gold-light); }
+.ways .call:focus-visible { outline-color: var(--black); outline-offset: -7px; }
+.hours { display: grid; grid-template-columns: 28px 1fr; align-items: center; gap: 0 14px; }
+.hours .icon { grid-row: span 2; width: 25px; height: 25px; color: var(--gold); }
+.hours b { color: var(--cream); font-weight: 600; }
+.hours span { font-size: 1rem; line-height: 1.4; }
+.map { height: min(84vw, 360px); margin-inline: calc(-1 * var(--gutter)); background: var(--soot); }
+.map iframe { display: block; width: 100%; height: 100%; border: 0; filter: grayscale(1) invert(.93) sepia(.8) saturate(1.25) brightness(1.08); }
+@media (hover: hover) {
+  .ways a:hover { background: var(--coal); }
+  .ways a:hover b { color: var(--gold); }
+  .ways .call:hover { background: var(--gold-light); }
+  .ways .call:hover b { color: var(--black); }
+}
+@media (min-width: 700px) {
+  .reach { padding-bottom: 40px; }
+  .reach h1 { font-size: clamp(2.4rem, 3.2vw, 3.25rem); }
+  .ways { border: 1px solid var(--line); }
+  .ways a { padding: 12px 22px; }
+  .ways a:last-child { border: 0; }
+  .ways .call { margin: 0; padding: 16px 22px; }
+  .ways .call b { font-size: clamp(2.25rem, 2.9vw, 2.9rem); }
+  .map { height: 400px; }
+}
+/* Two by two where there is room for the email address: between tablet and laptop it is a plain list */
+@media (min-width: 700px) and (max-width: 899px), (min-width: 1400px) {
+  .ways { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .ways a { padding-block: 20px; border: 0; }
+  .ways a:nth-child(-n + 3) { border-bottom: 1px solid var(--line); }
+  .ways a:nth-child(even) { border-right: 1px solid var(--line); }
+  .ways .call { grid-column: 1 / -1; padding-block: 22px; border: 0; }
+}
+@media (min-width: 900px) {
+  .reach .wrap { grid-template: "title hours" auto "ways map" minmax(clamp(400px, 60svh, 640px), auto) / minmax(0, 1fr) minmax(0, 1fr); gap: 28px clamp(28px, 3vw, 56px); align-items: end; }
+  .reach h1 { grid-area: title; }
+  .hours { grid-area: hours; }
+  .ways { grid-area: ways; height: 100%; }
+  .map { grid-area: map; height: 100%; margin: 0 calc(-1 * max(var(--gutter), (100vw - var(--wide)) / 2)) 0 0; }
+}
+@media (min-width: 1700px) {
+  .ways a, .ways .call { padding-inline: 36px; gap: 4px 20px; }
+  .ways .icon { width: 30px; height: 30px; }
+  .ways a:not(.call) b { font-size: 1.6rem; }
+}
+
+/* The message, written here and sent from the visitor's own app */
+.write { display: grid; gap: 30px; }
+.write [hidden] { display: none; }
+.write-head .lede { margin-top: 14px; }
+.topics legend { padding: 0; margin-bottom: 12px; }
+.topics > div { display: flex; flex-wrap: wrap; gap: 10px; }
+.topics label { position: relative; cursor: pointer; }
+.topics input { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; margin: 0; padding: 0; opacity: 0; cursor: pointer; }
+.topics label span { display: flex; align-items: center; min-height: 48px; padding: 8px 19px; border: 1.5px solid rgb(216 173 84 / .34); border-radius: 999px; color: var(--cream); line-height: 1.3; transition: background-color .3s, color .3s, border-color .3s; }
+.topics input:checked + span { background: var(--gold); border-color: var(--gold); color: var(--black); font-weight: 500; }
+.topics input:focus-visible + span { outline: 2px solid var(--gold-light); outline-offset: 3px; }
+@media (hover: hover) { .topics input:not(:checked):hover + span { border-color: var(--gold); } }
+.write input[type="date"] { -webkit-appearance: none; appearance: none; text-align: left; }
+.write [aria-invalid="true"] { border-color: var(--gold-light); border-width: 2.5px; }
+.error { color: var(--gold-light); font-weight: 500; }
+.error:empty { display: none; }
+/* The gold sheet is the message as the salon will read it, with the buttons that send it */
+.outbox { display: flex; flex-direction: column; align-items: start; gap: 16px; padding: clamp(20px, 2.4vw, 36px); background: var(--gold); color: var(--black); scroll-margin-bottom: calc(var(--dock) + 16px); }
+.outbox-title { font-weight: 600; }
+.preview { flex: 1; align-self: stretch; line-height: 1.5; white-space: pre-line; overflow-wrap: anywhere; }
+.outbox .btn { background: var(--black); border-color: var(--black); color: var(--gold-light); }
+.outbox .btn-line { background: transparent; color: var(--black); }
+.outbox :focus-visible { outline-color: var(--black); }
+@media (hover: hover) { .outbox .btn:hover { background: var(--soot); color: var(--cream); } }
+.outbox .form-note { min-height: 0; color: var(--black); font-weight: 500; }
+.outbox .form-note:empty { display: none; }
+.copy { min-height: 44px; padding: 0; background: none; border: 0; color: var(--black); font-weight: 600; cursor: pointer; text-decoration: underline; text-underline-offset: 5px; }
+@media (max-width: 480px) { .outbox .btn-row, .outbox .btn { width: 100%; } }
+@media (min-width: 700px) {
+  .write .form { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .write .form > * { grid-column: 1 / -1; }
+  .write .form > .field:nth-of-type(1):not(.topics) { grid-column: 1; }
+  .write .form > #day-field { grid-column: 2; }
+}
+@media (min-width: 1100px) {
+  .write { --apart: calc(clamp(36px, 4vw, 72px) - 24px); }
+  .write-head, .write .form { display: grid; grid-template-columns: .7fr .7fr 1fr; column-gap: 24px; }
+  .write-head { align-items: end; }
+  .write-head h2 { grid-column: 1 / span 2; }
+  .write-head .lede { margin: 0 0 0 var(--apart); }
+  .write .form { grid-template-rows: auto auto 1fr; }
+  .write .form > * { grid-column: 1 / span 2; }
+  .write .form > .outbox { grid-column: 3; grid-row: 1 / -1; margin-left: var(--apart); }
+}
+
+/* Questions people ask before a visit */
+.before { display: grid; gap: 24px; }
+.before figure { display: none; }
+.answers details { border-bottom: 1px solid var(--line); }
+.answers details:first-child { border-top: 1px solid var(--line); }
+.answers summary { position: relative; padding: 18px 48px 18px 0; list-style: none; text-wrap: balance; cursor: pointer; font: 400 1.35rem/1.25 var(--display); color: var(--cream); transition: color .3s; }
+.answers summary::-webkit-details-marker { display: none; }
+.answers summary::before, .answers summary::after { content: ""; position: absolute; right: 6px; top: 50%; width: 18px; height: 1.5px; background: var(--gold); transition: transform .5s var(--ease); }
+.answers summary::after { transform: rotate(90deg); }
+.answers details[open] summary::after { transform: none; }
+.answers details p { max-width: 52em; padding: 0 40px 24px 0; }
+.answers details::details-content { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .5s var(--ease), opacity .4s, content-visibility .5s allow-discrete; }
+.answers details[open]::details-content { grid-template-rows: 1fr; opacity: 1; }
+.answers details > div { min-height: 0; overflow: hidden; }
+@media (hover: hover) { .answers summary:hover { color: var(--gold); } }
+@media (min-width: 900px) {
+  .before { grid-template-columns: 1fr 1.5fr; gap: clamp(40px, 5vw, 88px); align-items: start; }
+  .before figure { display: block; margin-top: 30px; }
+  .before figure img { width: 100%; aspect-ratio: 1.2; object-fit: cover; object-position: 50% 78%; }
+}
+@media (prefers-reduced-motion: reduce) { .answers details::details-content { transition: none; } }

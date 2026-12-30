@@ -1,539 +1,378 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Our Services - Eve beauty Salon & Spa
-        Salon</title>
-    <meta name="description"
-        content="Explore our comprehensive range of beauty services including hair styling, keratin treatments, facials, waxing, threading, and more for men, women, and children.">
-    <link rel="icon" href="images/logo.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Services and prices | Eve Beauty Salon & Spa, Moncton</title>
+    <meta name="description" content="Every service and price at Eve Beauty Salon & Spa in Moncton: haircuts, colour, keratin, brows, facials, nails, waxing, henna, tattoo and bridal packages.">
+    <meta name="theme-color" content="#080706">
+    <link rel="canonical" href="https://evebeautysalonandspa.com/services.html">
+    <meta property="og:title" content="Services and prices, Eve Beauty Salon & Spa">
+    <meta property="og:description" content="Haircuts, colour, brows, facials, nails, waxing, henna and packages in Moncton, with prices.">
+    <meta property="og:image" content="https://evebeautysalonandspa.com/images/eve/colour.webp">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="images/eve/icon-180.png">
+    <link rel="apple-touch-icon" href="images/eve/icon-180.png">
+    <link rel="preload" href="fonts/belleza.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/services.css">
+    <script>document.documentElement.classList.add('js')</script>
+    <script src="js/site.js" defer></script>
+    <script src="js/services.js" defer></script>
 </head>
 
 <body>
-    <!-- Header -->
-    <header>
-        <div class="container header-container">
-            <div class="logo">
-                <img src="images/logo.png" alt="Eve Beauty Salon & SpaSalon Logo"> <!--this is for the logo-->
-                <h1>Eve beauty Salon & Spa</h1> <!-- this is the section i left for the company name -->
-            </div>
-            <nav>
-                <ul>
-                    <li><a href="index.html" >Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="services.html" class="active">Services</a></li>
-                    <li><a href="gallery.html" >Gallery</a></li>
-                    <li><a href="contact.html" >Contact</a></li>
-                    <li class="color-animate"><a href="threading.html">House Of Threading</a></li>
+    <a class="skip" href="#main">Skip to content</a>
 
-                </ul>
-                <button class="mobile-menu-btn">
-                    <i class="fas fa-bars"></i>
-                </button>
+    <!-- Header: the same on every page. aria-current="page" marks the page you are on. -->
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="index.html" aria-label="Eve Beauty Salon & Spa, home">
+                <img src="images/eve/mark.webp" alt="" width="58" height="58">
+                <span><b>Eve</b><span>Beauty Salon & Spa</span></span>
+            </a>
+            <nav class="nav" aria-label="Main">
+                <a href="services.html" aria-current="page">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a class="btn" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book</a>
             </nav>
+            <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
         </div>
     </header>
+    <div class="menu" id="menu">
+        <nav aria-label="Menu">
+            <ul>
+                <li style="--i:0"><a href="index.html">Home</a></li>
+                <li style="--i:1"><a href="services.html" aria-current="page">Services</a></li>
+                <li style="--i:2"><a href="gallery.html">Gallery</a></li>
+                <li style="--i:3"><a href="about.html">About</a></li>
+                <li style="--i:4"><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-foot">
+            <p data-hours>Open Monday to Saturday, 10 AM to 7 PM</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=16+Waterloo+St+Moncton+NB+E1C+1A8">16 Waterloo Street, Moncton</a>
+            <a href="tel:+15068995120">(506) 899-5120</a>
+        </div>
+    </div>
 
-    <!-- Main Content -->
-    <main>
-        <!-- Page Title -->
-        <section class="hero services-bg-img" style="padding: 80px 0;">
-            <div class="container">
-                <h2>Our Services</h2>
-                <p>Discover our comprehensive range of professional beauty services designed to enhance your natural
-                    beauty.</p>
-            </div>
-        </section>
-
-        <!-- Services Introduction -->
-        <section class="section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Beauty Services for Everyone</h2>
-                </div>
-                <p style="text-align: center; max-width: 800px; margin: 0 auto 50px;">At Eve beauty Salon & Spa
-                    Salon, we offer a wide range of services for men, women, and children. Our team of skilled
-                    professionals uses premium products and the latest techniques to deliver exceptional results.
-                    Whether you're looking for a simple trim or a complete makeover, we have the expertise to exceed
-                    your expectations.</p>
-
-                <div
-                    style="background-color: var(--light-gold); padding: 30px; border-radius: 10px; margin-bottom: 50px; text-align: center;">
-                    <h3 style="color: var(--dark-blue); margin-bottom: 15px;">Book Your Appointment Today</h3>
-                    <p style="margin-bottom: 20px;">Call us at <a style="color: black; text-decoration: none; "
-                            href="tel:+15068995120"><b>+1 (506) 899-5120</b> or visit our <a href="contact.html"
-                                style="color: var(--dark-blue); font-weight: 600;">contact page</a> to schedule your
-                            appointment.</p>
-                    <a href="https://www.fresha.com/a/kingsman-moncton-154-humphrey-street-j0wposot/all-offer?venue=true"
-                        class="btn">Book Now</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Hair Styling Services -->
-        <section id="hair" class="section" style="background-color: var(--light-gray);">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Hair Styling Services</h2>
-                </div>
-                <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/Women's-Haircut-Styling.jpg" alt="Women's Haircut & Styling">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Women's Haircut & Styling</h3>
-                            <p>Includes consultation, shampoo, conditioning, precision cut, and blow-dry styling. Our
-                                stylists will help you find the perfect look to complement your features and lifestyle.
-                            </p>
-                            <div class="service-price">$40 - $60</div>
-                        </div>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/Men's-Haircut-Styling-min.jpg" alt="Men's Haircut & Styling">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Men's Haircut & Styling</h3>
-                            <p>Precision cut tailored to your preferences, includes consultation, shampoo, and styling.
-                                Perfect for maintaining your current style or trying something new.</p>
-                            <div class="service-price">$25 - $45</div>
-                        </div>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/Children's-Haircut.jpg" alt="Children's Haircut">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Children's Haircut</h3>
-                            <p>Gentle, patient service for our youngest clients. Includes shampoo and simple styling.
-                                Our stylists are experienced in making children feel comfortable and at ease.</p>
-                            <div class="service-price">$20 - $35</div>
-                        </div>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/Hair-Coloring.jpg" alt="Hair Coloring">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Hair Coloring</h3>
-                            <p>Full color, partial or full highlights, balayage, or ombre.
-                                Our colorists are experts at creating natural-looking, dimensional color that enhances
-                                your skin tone.</p>
-                            <div class="service-price">$75 - $150</div>
-                        </div>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card-img ">
-                            <div class="img-mod">
-                                <img src="images/placeholders/perm-men (2).jpeg" alt="Perm">
-                                <img src="images/placeholders/perm-men (1).jpeg" alt="Perm">
-                            </div>
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Perm</h3>
-                            <p>Create beautiful, long-lasting curls or waves. Consultation required to determine the
-                                best approach for your hair type.</p>
-                            <div class="service-price">$100 - $150</div>
-                        </div>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/Protein-Treatment.webp" alt="Beard Trim & Styling">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Highlights</h3>
-                            <p>Precision beard trimming and shaping to enhance your facial features. Includes hot towel
-                                treatment and beard conditioning.</p>
-                            <div class="service-price">$180 - $300</div>
-                        </div>
+    <main id="main">
+        <section class="page-head services-head">
+            <div class="wrap">
+                <h1>Services and&nbsp;prices</h1>
+                <div>
+                    <p class="lede">Hair, skin, brows and nails for women, men and children. Where a price is a range, send us a message and we will tell you where yours falls.</p>
+                    <div class="btn-row">
+                        <a class="btn" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book a visit</a>
+                        <a class="btn btn-line" href="https://wa.me/15068995120?text=Hello%20Samira%2C%20I%20have%20a%20question%20about%20a%20price.">Ask about a price</a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Hair Treatments -->
-        <section id="treatments" class="section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Hair Treatments</h2>
-                </div>
-                <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/Keratin-Treatment.jpg" alt="Keratin Treatment">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Keratin Treatment</h3>
-                            <p>Smooths frizz and reduces curl while adding incredible shine and manageability. Results
-                                last up to 3-5 months with proper care.</p>
-                            <div class="service-price">$150 - $300</div>
-                        </div>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/protein.png" alt="Protein Treatment">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Protein Treatment</h3>
-                            <p>Strengthens damaged hair by replenishing lost protein. Ideal for chemically treated or
-                                heat-damaged hair.</p>
-                            <div class="service-price">$120 - $200</div>
-                        </div>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/Deep-Conditioning.webp" alt="Deep Conditioning">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Deep Conditioning</h3>
-                            <p>Intensive moisture treatment that restores hydration to dry, brittle hair. Includes scalp
-                                massage and steam treatment.</p>
-                            <div class="service-price">$45 - $65</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <div class="price-list">
+            <!-- Stays under the header while you scroll. js/services.js marks the section in view. -->
+            <nav class="cats" aria-label="Service categories">
+                <ul>
+                    <li><a href="#hair">Hair</a></li>
+                    <li><a href="#treatments">Treatments</a></li>
+                    <li><a href="#eyebrows">Brows and lashes</a></li>
+                    <li><a href="#facial">Facials</a></li>
+                    <li><a href="#nails">Nails and head spa</a></li>
+                    <li><a href="#waxing">Waxing</a></li>
+                    <li><a href="#henna">Henna and piercing</a></li>
+                    <li><a href="#tattoo">Tattoo</a></li>
+                    <li><a href="#packages">Packages</a></li>
+                </ul>
+            </nav>
 
-        <!-- Nail section           ************* -->
-        <!-- <section id="nail" class="section" style="background-color: var(--light-gray);">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Nail Services</h2>
+            <section class="hair" id="hair">
+                <div class="hang">
+                    <div data-reveal="photo"><img src="images/eve/layers.webp" width="560" height="650" alt="Woman with long brown layers and a soft fringe" style="object-position:50% 30%"></div>
+                    <div data-reveal="photo" style="--d:.1s"><img src="images/eve/perm-men.webp" width="474" height="842" alt="Young man with a curly perm, short at the sides" style="object-position:50% 42%"></div>
+                    <div data-reveal="photo" style="--d:.2s"><img src="images/eve/boy-cut.webp" width="600" height="600" alt="Boy with a short faded cut, styled up on top" style="object-position:54% 40%"></div>
+                    <div data-reveal="photo" style="--d:.3s"><img src="images/eve/colour.webp" srcset="images/eve/colour-s.webp 640w, images/eve/colour.webp 1200w" sizes="(min-width: 900px) 34vw, 1px" width="1200" height="900" loading="lazy" alt="Long blonde hair with pink ends, seen from behind" style="object-position:50% 40%"></div>
+                    <div data-reveal="photo" style="--d:.4s"><img src="images/eve/highlights.webp" srcset="images/eve/highlights-s.webp 640w, images/eve/highlights.webp 1024w" sizes="(min-width: 900px) 36vw, 1px" width="1024" height="683" loading="lazy" alt="Highlights being painted and folded into foils" style="object-position:38% 50%"></div>
                 </div>
-                <div class="services-grid cneter-T">
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/nail (3).jpeg" alt="Special Occasion Styling">
-                        </div>
-                        <div class="service-card-content">
+                <div class="wrap hair-body">
+                    <div class="cat-head" data-reveal>
+                        <h2>Hair</h2>
+                        <a class="btn btn-line" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book hair</a>
+                    </div>
+                    <ul class="rates" data-reveal>
+                        <li><h3>Women's haircut and styling</h3><span class="price">$40 to $60</span><p>Consultation, shampoo, conditioning, cut and blow-dry.</p></li>
+                        <li><h3>Men's haircut and styling</h3><span class="price">$25 to $45</span><p>Consultation, shampoo, cut and styling. Keep your usual or try something new.</p></li>
+                        <li><h3>Children's haircut</h3><span class="price">$20 to $35</span><p>Shampoo, cut and simple styling, done gently and with patience.</p></li>
+                        <li><h3>Hair colouring</h3><span class="price">$75 to $150</span><p>Full colour, balayage or ombre, in a tone that suits your skin.</p></li>
+                        <li><h3>Highlights</h3><span class="price">$180 to $300</span><p>Fine, lighter strands woven through your own colour to add brightness and depth. Partial or full head.</p></li>
+                        <li><h3>Perm</h3><span class="price">$100 to $150</span><p>Curls or waves that last. We start with a consultation to see what your hair will take.</p></li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="treatments coal" id="treatments">
+                <div class="treat-photos">
+                    <div class="treat-main" data-reveal="photo"><img src="images/eve/keratin.webp" srcset="images/eve/keratin-s.webp 640w, images/eve/keratin.webp 1200w" sizes="(min-width: 900px) 42vw, 100vw" width="1200" height="813" loading="lazy" alt="The same long hair before and after a keratin treatment, frizzy on the left and smooth on the right"></div>
+                    <div class="treat-small" data-reveal="photo" style="--d:.25s"><img src="images/eve/conditioning.webp" srcset="images/eve/conditioning-s.webp 640w, images/eve/conditioning.webp 1280w" sizes="(min-width: 900px) 58vw, 41vw" width="1280" height="720" loading="lazy" alt="Conditioner being massaged into a client's hair at the basin" style="object-position:62% 50%"></div>
+                </div>
+                <div class="treat-body">
+                    <h2 data-reveal>Hair treatments</h2>
+                    <ul class="rates" data-reveal>
+                        <li><h3>Keratin treatment</h3><span class="price">$150 to $300</span><p>Smooths frizz, loosens curl and adds shine. Lasts 3 to 5 months with proper care.</p></li>
+                        <li><h3>Protein treatment</h3><span class="price">$120 to $200</span><p>Puts strength back into hair damaged by heat, colour or chemicals.</p></li>
+                        <li><h3>Deep conditioning</h3><span class="price">$45 to $65</span><p>Moisture for dry, brittle hair, with steam and a scalp massage.</p></li>
+                    </ul>
+                    <a class="btn btn-line" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book a treatment</a>
+                </div>
+            </section>
+
+            <section class="brows" id="eyebrows">
+                <div class="wrap">
+                    <div class="cat-head" data-reveal>
+                        <h2>Brows and lashes</h2>
+                        <a class="btn btn-line" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book brows or lashes</a>
+                    </div>
+                    <ul class="rates brow-row">
+                        <li><div data-reveal="photo"><img src="images/eve/threading-2.webp" srcset="images/eve/threading-2-s.webp 640w, images/eve/threading-2.webp 1400w" sizes="(min-width: 900px) 42vw, 100vw" width="1400" height="933" loading="lazy" alt="Client with her eyes closed while a thread is drawn along her brow" style="object-position:50% 40%"></div>
+                            <h3>Eyebrow threading</h3><span class="price">$15 to $20</span><p>Clean, defined brows in an exact shape. A good choice for sensitive skin.</p></li>
+                        <li><div data-reveal="photo" style="--d:.12s"><img src="images/eve/lashes.webp" srcset="images/eve/lashes-s.webp 640w, images/eve/lashes.webp 1280w" sizes="(min-width: 900px) 46vw, 1px" width="1280" height="720" loading="lazy" alt="Close view of an eye with long, dark, lifted lashes" style="object-position:46% 50%"></div>
+                            <h3>Lift and lamination for eyebrows and lashes</h3><span class="price">$55 to $95</span><p>We talk first about the shape that flatters your face, then lift and set the hairs.</p></li>
+                        <li><div data-reveal="photo" style="--d:.24s"><img src="images/eve/brow-detail.webp" width="616" height="334" loading="lazy" alt="Brown tint being painted onto an eyebrow with a fine brush" style="object-position:84% 50%"></div>
+                            <h3>Eyebrow and lash tinting</h3><span class="price">$15 to $25</span><p>Semi-permanent colour, so you can skip the brow pencil and mascara.</p></li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="facial coal" id="facial">
+                <div class="wrap facial-grid">
+                    <div class="cat-head" data-reveal>
+                        <h2>Facials</h2>
+                        <a class="btn btn-line" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book a facial</a>
+                    </div>
+                    <article class="facial-one">
+                        <div data-reveal="photo"><img src="images/eve/facial-glow.webp" srcset="images/eve/facial-glow-s.webp 640w, images/eve/facial-glow.webp 1400w" sizes="(min-width: 900px) 54vw, 100vw" width="1400" height="934" loading="lazy" alt="Pink mask being brushed over a client's cheek" style="object-position:50% 40%"></div>
+                        <div class="rate" data-reveal><h3>Classic facial</h3><span class="price">$70 to $95</span><p>Cleansing, exfoliation, extraction, a mask and moisturizer chosen for your skin type. Includes a face and shoulder massage.</p></div>
+                    </article>
+                    <article class="facial-two">
+                        <div data-reveal="photo"><img src="images/eve/acne.webp" srcset="images/eve/acne-s.webp 640w, images/eve/acne.webp 1000w" sizes="(min-width: 900px) 34vw, 78vw" width="1000" height="550" loading="lazy" alt="Extraction on a client's jawline during an acne facial" style="object-position:60% 50%"></div>
+                        <div class="rate" data-reveal><h3>Acne treatment facial</h3><span class="price">$85 to $105</span><p>A deep clean for blocked pores and angry skin, with extraction and a mask made for acne.</p></div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="nails" id="nails">
+                <span class="old-id" id="nail"></span>
+                <div class="wrap nails-grid">
+                    <div class="cat-head" data-reveal>
+                        <h2>Nails and head&nbsp;spa</h2>
+                        <a class="btn btn-line" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book nails or head spa</a>
+                    </div>
+                    <div class="nails-lists">
+                        <div data-reveal>
                             <h3>Nails</h3>
-                            <p>From classic manicures to intricate nail art, our nail technicians deliver flawless
-                                results with attention to detail. Choose from gel, acrylic,
-                                or natural nail services to keep your hands looking polished and perfectly styled for
-                                any occasion.</p>
-                            <div class="service-price">$65 - $95</div>
+                            <dl class="mini">
+                                <div><dt>Shellac colour change</dt><dd class="price">$30</dd></div>
+                                <div><dt>Overlay</dt><dd class="price">$65</dd></div>
+                                <div><dt>Gel or acrylic refill</dt><dd class="price">$55</dd></div>
+                                <div><dt>Gel or acrylic removal</dt><dd class="price">$25</dd></div>
+                                <div><dt>Nail art</dt><dd class="price">$5 per finger</dd></div>
+                            </dl>
+                            <p>Not sure what to ask for, or have a photo of nails you like? <a href="https://wa.me/15068995120?text=Hello%20Samira%2C%20I%20have%20a%20question%20about%20nails.">Send it on WhatsApp.</a></p>
+                        </div>
+                        <div data-reveal>
+                            <h3>Manicures and pedicures</h3>
+                            <dl class="mini">
+                                <div><dt>Men's manicure</dt><dd class="price">$50</dd></div>
+                                <div><dt>Men's pedicure</dt><dd class="price">$50</dd></div>
+                                <div><dt>Kids' manicure</dt><dd class="price">$30</dd></div>
+                                <div><dt>Kids' pedicure</dt><dd class="price">$30</dd></div>
+                            </dl>
+                        </div>
+                        <div data-reveal>
+                            <h3>Head spa</h3>
+                            <dl class="mini">
+                                <div><dt>Head spa treatment</dt><dd class="price">$75</dd></div>
+                                <div><dt>Head spa for men</dt><dd class="price">$65</dd></div>
+                            </dl>
                         </div>
                     </div>
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/pedicure.png" alt="Special Occasion Styling">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Manicure & Pedicure</h3>
-                            <p>Treat your hands and feet to expert care. From classic manicures to detailed nail art and
-                                relaxing pedicures,
-                                our technicians offer gel, acrylic, or natural finishes with precision and style—perfect
-                                for any occasion.</p>
-                            <div class="service-price">$45 - $70</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section> -->
-        <!-- Facial Treatments -->
-        <section id="facial" class="section" style="background-color: var(--light-gray);">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Facial Treatments</h2>
-                </div>
-                <div class="services-grid cneter-T">
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/Classic-Facial.webp" alt="Classic Facial">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Classic Facial</h3>
-                            <p>Cleansing, exfoliation, extraction, mask, and moisturizing treatment customized for your
-                                skin type. Includes relaxing face and shoulder massage.</p>
-                            <div class="service-price">$70 - $95</div>
-                        </div>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/Acne-Treatment-Facial.jpg" alt="Acne Treatment Facial">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Acne Treatment Facial</h3>
-                            <p>Deep cleansing and purifying treatment designed to clear congested pores and reduce
-                                inflammation. Includes specialized mask and extraction.</p>
-                            <div class="service-price">$85 - $105</div>
-                        </div>
+                    <!-- Five photos standing like the fingers of a hand -->
+                    <div class="fingers">
+                        <div data-reveal="photo"><img src="images/eve/nails-violet.webp" width="474" height="842" loading="lazy" alt="Violet nails with white flowers" style="object-position:60% 50%"></div>
+                        <div data-reveal="photo" style="--d:.08s"><img src="images/eve/nails-olive.webp" srcset="images/eve/nails-olive-s.webp 593w, images/eve/nails-olive.webp 720w" sizes="(min-width: 900px) 14vw, 20vw" width="720" height="1087" loading="lazy" alt="Olive green nails with gold glitter" style="object-position:52% 50%"></div>
+                        <div data-reveal="photo" style="--d:.16s"><img src="images/eve/nails-black.webp" width="564" height="846" loading="lazy" alt="Matte black and nude nails with fine black branches" style="object-position:100% 50%"></div>
+                        <div data-reveal="photo" style="--d:.24s"><img src="images/eve/nails-white.webp" srcset="images/eve/nails-white-s.webp 606w, images/eve/nails-white.webp 736w" sizes="(min-width: 900px) 14vw, 20vw" width="736" height="1089" loading="lazy" alt="White nails with small flowers, worn with gold rings" style="object-position:62% 40%"></div>
+                        <div data-reveal="photo" style="--d:.32s"><img src="images/eve/nails-red.webp" srcset="images/eve/nails-red-s.webp 640w, images/eve/nails-red.webp 736w" sizes="(min-width: 900px) 14vw, 20vw" width="736" height="980" loading="lazy" alt="Red and pink nails with hearts" style="object-position:42% 50%"></div>
                     </div>
                 </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- Eyebrow Services -->
-        <section id="eyebrows" class="section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Eyebrow & Lash Services</h2>
+            <section class="waxing coal" id="waxing">
+                <div class="wax-photo" data-reveal="photo"><img src="images/eve/body-wax.webp" srcset="images/eve/body-wax-s.webp 640w, images/eve/body-wax.webp 1400w" sizes="(min-width: 900px) 75vw, 100vw" width="1400" height="787" loading="lazy" alt="Warm wax being smoothed onto a client's leg" style="object-position:36% 50%"></div>
+                <div class="wax-body">
+                    <h2 data-reveal>Waxing</h2>
+                    <ul class="rates" data-reveal>
+                        <li><h3>Facial waxing</h3><span class="price">$35 to $45</span><p>Lip, chin, cheeks or full face, with a gentle wax made for facial skin.</p></li>
+                        <li><h3>Body waxing</h3><span class="price">$90 to $150</span><p>Arms, legs, back, chest or bikini area. Smooth results that last, with care for your comfort.</p></li>
+                    </ul>
+                    <a class="btn btn-line" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book waxing</a>
                 </div>
-                <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/Eyebrow-Threading.jpeg" alt="Eyebrow Threading">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Eyebrow Threading</h3>
-                            <p>Precise hair removal technique that creates clean, defined brows. Perfect for sensitive
-                                skin and achieving exact shapes.</p>
-                            <div class="service-price">$15 - $20</div>
-                        </div>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/Lift & Lamination.png" alt="Eyebrow Shaping">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Lift & Lamination for eyebrow and lashes</h3>
-                            <p>Custom brow design to enhance your natural features. Includes consultation to determine
-                                the most flattering shape for your face.</p>
-                            <div class="service-price">$55 - $95</div>
-                        </div>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/eyelashes (2).png" alt="Lash Tinting">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Eyebrow & Lash Tinting</h3>
-                            <p>Semi-permanent color for brows and lashes. Enhances definition and eliminates the need
-                                for daily makeup application.</p>
-                            <div class="service-price">$15 - $25</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- Tatoo-->
-        <section id="Tatoo" class="section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Tatoo Services</h2>
+            <section class="henna" id="henna">
+                <div class="wrap henna-grid">
+                    <h2 data-reveal>Henna and ear&nbsp;piercing</h2>
+                    <div class="henna-photo" data-reveal="photo"><img src="images/eve/henna-2.webp" width="620" height="620" loading="lazy" alt="Henna leaves and dots trailing across a hand with red nails" style="object-position:50% 60%"></div>
+                    <div class="henna-rate rate" data-reveal><h3>Henna art</h3><span class="price">$35 to $45</span><p>Traditional and modern patterns in 100% natural, skin-safe henna. For weddings, parties, cultural events or an ordinary Tuesday.</p></div>
+                    <div class="pierce-photo" data-reveal="photo"><img src="images/eve/piercing.webp" srcset="images/eve/piercing-s.webp 640w, images/eve/piercing.webp 1024w" sizes="(min-width: 900px) 28vw, 78vw" width="1024" height="1280" loading="lazy" alt="Ear with a full set of small gold and crystal earrings" style="object-position:50% 45%"></div>
+                    <div class="pierce-rate rate" data-reveal><h3>Ear piercing</h3><span class="price">$40 to $60</span><p>Hygienic, hypoallergenic piercing for children and adults. Choose your earrings here and go home with aftercare instructions.</p>
+                        <a class="btn btn-line" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book a time</a></div>
                 </div>
-                <div class="services-grid cneter-T">
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/tatoo2.png" alt="Perm"> <!-- tatoo -->
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Tattoo</h3>
-                            <p>Whether you're getting your first piece or adding to your collection,
-                                our skilled tattoo artists bring your vision to life with precision and creativity.
-                                We offer custom designs, fine line work, and bold statement pieces—all in a clean,
-                                professional environment.</p>
-                            <div class="service-price">$90 - $300+</div>
-                        </div>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/Permanent-makeup-1.png" alt="Perm"> <!-- permanent makeup-->
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Permanent Makeup</h3>
-                            <p>Enhance your features with expertly applied permanent makeup. From flawless brows and
-                                defined eyeliner to softly tinted lips,
-                                our artists create natural-looking results that complement your unique beauty and
-                                simplify your daily routine.</p>
-                            <div class="service-price">$230 - $350</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- Waxing & Threading -->
-        <section id="waxing" class="section" style="background-color: var(--light-gray);">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Waxing & Additional Services</h2>
-                </div>
-                <div class="services-grid cneter-T">
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/Facial-Waxing.webp" alt="Facial Waxing">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Facial Waxing</h3>
-                            <p>Gentle waxing for lip, chin, cheeks, or full face. Uses premium wax formulated for
-                                sensitive facial skin.</p>
-                            <div class="service-price">$35 - $45</div>
-                        </div>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/Body-Waxing.jpeg" alt="Body Waxing">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Body Waxing</h3>
-                            <p>Smooth, long-lasting hair removal for arms, legs, back, chest, or bikini area. Performed
-                                with care and attention to comfort.</p>
-                            <div class="service-price">$90 - $150</div>
-                        </div>
-                    </div>
-                </div>
-            </div> <br> <br>
-            <!-- henna services-->
-            <div class="container">
-                <div class="section-title">
-                    <h2>Henna & Ear-Piercing Services </h2>
-                </div>
-                <div class="services-grid cneter-T">
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/henna1.jpg" alt="Facial Waxing">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Henna Art</h3>
-                            <p>Elevate your style with our exquisite henna designs—perfect for weddings, parties,
-                                cultural events, or a touch of everyday beauty.
-                                We specialize in traditional and modern henna patterns, crafted with 100% natural,
-                                skin-safe henna.</p>
-                            <div class="service-price">$35 - $45</div>
-                        </div>
-                    </div>
+            </section>
 
-                    <div class="service-card">
-                        <div class="service-card-img">
-                            <img src="images/placeholders/Ear-Piercing.webp" alt="Ear Piercing">
-                        </div>
-                        <div class="service-card-content">
-                            <h3>Ear Piercing</h3>
-                            <p>Professional,Anti alergic, hygienic ear piercing for children and adults.full aftercare
-                                instructions for a smooth,
-                                safe healing process and a selection of earrings offered in-store.</p>
-                            <div class="service-price">$40 - $60</div>
-                        </div>
-                    </div>
+            <section class="tattoo" id="tattoo">
+                <span class="old-id" id="Tatoo"></span>
+                <div class="tattoo-photo" data-reveal="photo"><img src="images/eve/tattoo.webp" srcset="images/eve/tattoo-s.webp 640w, images/eve/tattoo.webp 1400w" sizes="100vw" width="1400" height="788" loading="lazy" alt="Tattoo artist in black gloves working on a client's arm" style="object-position:30% 50%"></div>
+                <div class="tattoo-body">
+                    <h2 data-reveal>Tattoo and permanent makeup</h2>
+                    <ul data-reveal>
+                        <li><img src="images/eve/tattoo-back.webp" width="356" height="241" loading="lazy" alt="Fine line tattoo between the shoulder blades" style="object-position:50% 45%"><div class="rate"><h3>Tattoo</h3><span class="price">$90 to $300+</span><p>Custom designs, from fine line work to bold pieces. Your first or your next, in a clean, professional space.</p></div></li>
+                        <li><img src="images/eve/microblading.webp" width="438" height="294" loading="lazy" alt="Brow being shaded with a permanent makeup tool" style="object-position:56% 60%"><div class="rate"><h3>Permanent makeup</h3><span class="price">$230 to $350</span><p>Fuller brows, defined eyeliner or softly tinted lips that look natural and save you time each morning.</p></div></li>
+                    </ul>
+                    <a class="btn btn-line" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book tattoo or makeup</a>
                 </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- Service Packages -->
-        <section class="section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Special Packages</h2>
+            <section class="packages coal" id="packages">
+                <div class="wrap">
+                    <div class="packages-head" data-reveal>
+                        <h2>Packages</h2>
+                        <p class="lede">Several services together, at one price.</p>
+                    </div>
+                    <article class="bridal">
+                        <div class="mirror"><img src="images/eve/bridal.webp" srcset="images/eve/bridal-s.webp 640w, images/eve/bridal.webp 1400w" sizes="(min-width: 900px) 900px, 700px" width="1400" height="933" loading="lazy" alt="Bridal curls pinned with a vine of small white flowers" style="object-position:39% 50%"></div>
+                        <div class="bridal-more" data-reveal="photo"><img src="images/eve/updos.webp" srcset="images/eve/updos-s.webp 640w, images/eve/updos.webp 1024w" sizes="(min-width: 1200px) 60vw, 1px" width="1024" height="536" loading="lazy" alt="Braided and curled updo with soft loose strands" style="object-position:0% 50%"></div>
+                        <div data-reveal>
+                            <h3>Bridal package</h3>
+                            <p class="price">$350</p>
+                            <ul>
+                                <li>Trial hair and makeup</li>
+                                <li>Styling on the day</li>
+                                <li>Eyebrow shaping</li>
+                                <li>Facial treatment</li>
+                                <li>Manicure/pedicure</li>
+                            </ul>
+                            <a class="btn" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book the bridal package</a>
+                        </div>
+                    </article>
+                    <div class="duo">
+                        <article>
+                            <div class="duo-photo" data-reveal="photo"><img src="images/eve/womens-cut.webp" srcset="images/eve/womens-cut-s.webp 640w, images/eve/womens-cut.webp 1400w" sizes="(min-width: 900px) 60vw, 100vw" width="1400" height="779" loading="lazy" alt="Woman with long blonde hair while a stylist checks the length" style="object-position:46% 50%"></div>
+                            <div data-reveal>
+                                <h3>Complete makeover</h3>
+                                <p class="price">$250</p>
+                                <ul>
+                                    <li>Haircut and colour</li>
+                                    <li>Facial</li>
+                                    <li>Eyebrow shaping</li>
+                                    <li>Makeup application</li>
+                                </ul>
+                                <a class="btn" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book the makeover</a>
+                            </div>
+                        </article>
+                        <article>
+                            <div class="duo-photo" data-reveal="photo" style="--d:.12s"><img src="images/eve/mens-portrait.webp" srcset="images/eve/mens-portrait-s.webp 597w, images/eve/mens-portrait.webp 1306w" sizes="(min-width: 900px) 24vw, 100vw" width="1306" height="1959" loading="lazy" alt="Man in a black suit with neatly styled dark hair" style="object-position:50% 40%"></div>
+                            <div data-reveal>
+                                <h3>Men's grooming package</h3>
+                                <p class="price">$120</p>
+                                <ul>
+                                    <li>Haircut</li>
+                                    <li>Beard trim</li>
+                                    <li>Facial</li>
+                                    <li>Scalp treatment</li>
+                                </ul>
+                                <a class="btn" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book grooming</a>
+                            </div>
+                        </article>
+                    </div>
                 </div>
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
-                    <div class="service-packages">
-                        <h3 class="service-details">Bridal Package</h3>
-                        <p style="margin-bottom: 20px;">Includes trial hair and makeup, day-of styling, eyebrow shaping,
-                            facial treatment, and manicure/pedicure.
-                            Perfect for your special day.</p>
-                        <div class="service-price">$350</div>
-                        <a href="https://www.fresha.com/a/kingsman-moncton-154-humphrey-street-j0wposot/booking?allOffer=true#modal-details"
-                            class="btn">Book Now</a>
-                    </div>
-                    <div class="service-packages">
-                        <h3 class="service-details">Complete Makeover</h3>
-                        <p style="margin-bottom: 50px;">Haircut and color, facial, eyebrow shaping, and makeup
-                            application.
-                            Transform your look in one visit.</p>
-                        <div class="service-price">$250</div>
-                        <a href="https://www.fresha.com/a/kingsman-moncton-154-humphrey-street-j0wposot/booking?allOffer=true#modal-details"
-                            class="btn">Book Now</a>
-                    </div>
-                    <div class="service-packages">
-                        <h3 class="service-details">Men's Grooming Package</h3>
-                        <p style="margin-bottom: 20px;">Haircut, beard trim, facial, and scalp treatment.
-                            The ultimate grooming experience for men.</p>
-                        <div class="service-price">$120</div>
-                        <a href="https://www.fresha.com/a/kingsman-moncton-154-humphrey-street-j0wposot/booking?allOffer=true#modal-details"
-                            class="btn">Book Now</a>
-                    </div>
-                </div>
-            </div>
-        </section>
+            </section>
+        </div>
 
-        <!-- Call to Action Section -->
-        <section class="section" style="background-color: var(--dark-blue); color: var(--white);">
-            <div class="container" style="text-align: center;">
-                <h2 style="color: var(--rose-gold); font-size: 2.5rem; margin-bottom: 20px;">Ready to Book Your Service?
-                </h2>
-                <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto 30px;">Contact us today to schedule your
-                    appointment. Our friendly staff is ready to answer any questions and help you choose the perfect
-                    services for your needs.</p>
-                <a href="contact.html" class="btn"
-                    style="background-color: var(--white); color: var(--pink); border-color: var(--white);">Contact Us
-                    Now</a>
+        <!-- Gold band: the same on every page -->
+        <section class="visit">
+            <div class="wrap">
+                <h2 data-reveal>16 Waterloo Street</h2>
+                <div class="visit-grid">
+                    <dl>
+                        <div><dt data-hours>Hours</dt><dd>Monday to Saturday<br>10 AM to 7 PM</dd></div>
+                        <div><dt>Call or text</dt><dd><a href="tel:+15068995120">(506) 899-5120</a></dd></div>
+                        <div><dt>Find us</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=16+Waterloo+St+Moncton+NB+E1C+1A8">Moncton, NB E1C 1A8</a></dd></div>
+                    </dl>
+                    <div class="btn-row">
+                        <a class="btn" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book a visit</a>
+                        <a class="btn btn-line" href="contact.html">Contact</a>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-container">
-                <div class="footer-about">
-                    <div class="footer-logo">
-                        <img src="images/logo.png" alt="Eve beauty Salon & Spa
-                         Salon Logo">
-                        <h4>Eve beauty Salon & Spa</h4>
-                    </div>
-                    <p>Providing premium hair and beauty services for men, women, and children.
-                        Our mission is to help you look and feel your absolute best.</p>
-                    <div class="social-links">
-                        <a href="https://wa.me/15068995120?text=Hello%20Samira%2C%20I%27m%20interested%20in%20your%20beauty%20services." 
-   target="_blank" 
-   class="whatsapp-link">
-  <i class="fab fa-whatsapp"></i></a>
-                        <a href="https://www.facebook.com/Samira.beauty.center"><i
-                                class="fab fa-facebook-f"></i></a>
-                        <a href="https://www.instagram.com/samira.beautician"><i class="fab fa-instagram"></i></a>
-
+    <!-- Footer: the same on every page -->
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/eve/mark.webp" alt="" width="128" height="128" loading="lazy">
+                    <p>Eve Beauty Salon & Spa. Hair and beauty for women, men and children in Moncton since 2010.</p>
+                    <div class="social">
+                        <a href="https://www.instagram.com/samira.beautician" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#instagram"/></svg></a>
+                        <a href="https://www.facebook.com/Samira.beauty.center" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#facebook"/></svg></a>
+                        <a href="https://wa.me/15068995120?text=Hello%20Samira%2C%20I%27m%20interested%20in%20your%20beauty%20services." aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#whatsapp"/></svg></a>
                     </div>
                 </div>
-                <div class="footer-links">
-                    <h3 class="footer-heading">Quick Links</h3>
+                <div>
+                    <h2>Explore</h2>
                     <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About Us</a></li>
                         <li><a href="services.html">Services</a></li>
                         <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
-                <div class="footer-links">
-                    <h3 class="footer-heading">Services</h3>
+                <div>
+                    <h2>Popular</h2>
                     <ul>
-                        <li><a href="services.html#hair">Hair Styling</a></li>
-                        <li><a href="services.html#treatments">Hair Treatments</a></li>
-                        <li><a href="services.html#facial">Facial Treatments</a></li>
-                        <li><a href="services.html#eyebrows">Eyebrow Services</a></li>
-                        <li><a href="services.html#waxing">Waxing & Threading</a></li>
+                        <li><a href="services.html#hair">Haircuts and colour</a></li>
+                        <li><a href="services.html#treatments">Keratin treatment</a></li>
+                        <li><a href="services.html#eyebrows">Brows and lashes</a></li>
+                        <li><a href="services.html#facial">Facials</a></li>
+                        <li><a href="services.html#packages">Bridal package</a></li>
                     </ul>
                 </div>
-                <div class="footer-hours">
-                    <h3 class="footer-heading">Opening Hours</h3>
-                    <p><span>Monday - Friday:</span> 10:00 AM - 7:00 PM</p>
-                    <p><span>Saturday:</span> 10:00 AM - 7:00 PM</p>
-                    <!-- <p><span>Sunday:</span> 11:00 AM - 5:00 PM</p> -->
-                    <p style="margin-top: 20px;"><i class="fas fa-phone"
-                            style="color: var(--gold); margin-right: 10px;"></i><a href="tel:+15068995120">+1 (506)
-                            899-5120</a></p>
-                    <p><i class="fas fa-envelope" style="color: var(--gold); margin-right: 10px;"></i> <a
-                            href="mailto:samira.goodarziii@gmail.com">samira.goodarziii@gmail.com</a></p>
+                <div>
+                    <h2>Visit</h2>
+                    <ul>
+                        <li><a href="https://www.google.com/maps/search/?api=1&query=16+Waterloo+St+Moncton+NB+E1C+1A8">16 Waterloo Street, Moncton</a></li>
+                        <li><a href="tel:+15068995120">(506) 899-5120</a></li>
+                        <li><a href="mailto:samira.goodarziii@gmail.com">samira.goodarziii@gmail.com</a></li>
+                    </ul>
+                    <p>Monday to Saturday, 10 AM to 7 PM</p>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Eve beauty Salon & Spa
-                    Salon. All Rights Reserved.</p>
-            </div>
+            <p class="legal">© <span data-year>2026</span> Eve Beauty Salon & Spa</p>
         </div>
     </footer>
 
-
+    <!-- Phones only: call, WhatsApp and book stay under the thumb -->
+    <nav class="dock" aria-label="Quick contact">
+        <a href="tel:+15068995120"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#phone"/></svg>Call</a>
+        <a href="https://wa.me/15068995120?text=Hello%20Samira%2C%20I%27m%20interested%20in%20your%20beauty%20services."><svg class="icon" aria-hidden="true"><use href="images/icons.svg#whatsapp"/></svg>WhatsApp</a>
+        <a href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#calendar"/></svg>Book</a>
+    </nav>
 </body>
 
 </html>

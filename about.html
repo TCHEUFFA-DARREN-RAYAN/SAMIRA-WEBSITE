@@ -1,317 +1,204 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - Eve beauty Salon & Spa
-
-    </title>
-    <meta name="description" content="Learn about Eve beauty Salon & Spa
-    's history, our team of professionals, and our commitment to excellence in hair and beauty services.">
-    <link rel="icon" href="images/logo.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>About Samira and Tima | Eve Beauty Salon & Spa, Moncton</title>
+    <meta name="description" content="Meet Samira, who founded the salon in 2010, and Tima, our senior colourist. Hair and beauty for women, men and children at 16 Waterloo Street, Moncton.">
+    <meta name="theme-color" content="#080706">
+    <link rel="canonical" href="https://evebeautysalonandspa.com/about.html">
+    <meta property="og:title" content="Meet Samira and Tima, Eve Beauty Salon & Spa">
+    <meta property="og:description" content="Who will be doing your hair, and what to expect in the chair.">
+    <meta property="og:image" content="https://evebeautysalonandspa.com/images/eve/samira.webp">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="images/eve/icon-180.png">
+    <link rel="apple-touch-icon" href="images/eve/icon-180.png">
+    <link rel="preload" href="fonts/belleza.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/about.css">
+    <script>document.documentElement.classList.add('js')</script>
+    <script src="js/site.js" defer></script>
 </head>
 
 <body>
-                        <!-- this is for the loading-->
+    <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Header -->
-    <header>
-        <div class="container header-container">
-            <div class="logo">
-                <img src="images/logo.png" alt="Eve Beauty Salon & SpaSalon Logo"> <!--this is for the logo-->
-                <h1>Eve beauty Salon & Spa</h1> <!-- this is the section i left for the company name -->
-            </div>
-            <nav>
-                <ul>
-                    <li><a href="index.html" >Home</a></li>
-                    <li><a href="about.html" class="active">About</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="gallery.html">Gallery</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                    <li class="color-animate"><a href="threading.html">House Of Threading</a></li>
-                </ul>
-                <button class="mobile-menu-btn">
-                    <i class="fas fa-bars"></i>
-                </button>
+    <!-- Header: the same on every page. aria-current="page" marks the page you are on. -->
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="index.html" aria-label="Eve Beauty Salon & Spa, home">
+                <img src="images/eve/mark.webp" alt="" width="58" height="58">
+                <span><b>Eve</b><span>Beauty Salon & Spa</span></span>
+            </a>
+            <nav class="nav" aria-label="Main">
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="about.html" aria-current="page">About</a>
+                <a href="contact.html">Contact</a>
+                <a class="btn" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book</a>
             </nav>
+            <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
         </div>
     </header>
+    <div class="menu" id="menu">
+        <nav aria-label="Menu">
+            <ul>
+                <li style="--i:0"><a href="index.html">Home</a></li>
+                <li style="--i:1"><a href="services.html">Services</a></li>
+                <li style="--i:2"><a href="gallery.html">Gallery</a></li>
+                <li style="--i:3"><a href="about.html" aria-current="page">About</a></li>
+                <li style="--i:4"><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-foot">
+            <p data-hours>Open Monday to Saturday, 10 AM to 7 PM</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=16+Waterloo+St+Moncton+NB+E1C+1A8">16 Waterloo Street, Moncton</a>
+            <a href="tel:+15068995120">(506) 899-5120</a>
+        </div>
+    </div>
 
-    <!-- Main Content -->
-    <main>
-        <!-- Page Title -->
-        <section class="hero about-bg-img" style="padding: 80px 0;">
-            <div class="container">
-                <h2>About Us</h2>
-                <p>Eve beauty Salon & Spa
-                    – Where Confidence Begins<br>
-                    Where style meets self-care. Discover tailored beauty experiences designed to highlight the best
-                    version of you.</p>
+    <main id="main">
+        <section class="people">
+            <div class="wrap">
+                <div class="people-copy">
+                    <h1>Meet Samira and&nbsp;Tima</h1>
+                    <p class="lede">Samira founded the salon in 2010. Tima is the one to see about colour. Sit down with either of them and it starts the same way, with a question: what would you like today?</p>
+                    <div class="btn-row">
+                        <a class="btn" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book a visit</a>
+                        <a class="btn btn-line" href="services.html">Services and prices</a>
+                    </div>
+                </div>
+                <div class="person">
+                    <div class="mirror"><img src="images/eve/samira.webp" srcset="images/eve/samira-s.webp 640w, images/eve/samira.webp 896w" sizes="(min-width: 700px) 620px, 440px" width="896" height="1084" fetchpriority="high" alt="Samira, long dark hair over one shoulder, taking her own photo in a mirror"></div>
+                    <h2>Samira</h2>
+                    <p>Founder and master stylist, with over 20 years of experience. Her specialties are precision cuts, colour correction and keratin.</p>
+                    <a class="link" href="https://www.instagram.com/samira.beautician"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#instagram"/></svg>Samira on Instagram</a>
+                </div>
+                <div class="person">
+                    <div class="portrait"><img src="images/eve/tima.webp" srcset="images/eve/tima-s.webp 615w, images/eve/tima.webp 1099w" sizes="(min-width: 700px) 620px, 110vw" width="1099" height="1600" alt="Tima smiling, with wine-red curls, long earrings and a black ruffled shirt"></div>
+                    <h2>Tima</h2>
+                    <p>Senior colourist, known for highlights and balayage that look natural. She is very good at matching a shade to skin tone.</p>
+                    <a class="link" href="services.html#hair">Colour prices <svg class="icon" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></a>
+                </div>
             </div>
         </section>
 
-        <!-- About Us Section -->
         <section class="section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>💖Our Story</h2>
+            <div class="wrap story">
+                <div class="story-text" data-reveal>
+                    <h2>It started small, with three stylists</h2>
+                    <p class="lede">Samira opened the doors in 2010. Today it is a full-service salon, and you can have your hair, brows, skin and nails done under one roof.</p>
+                    <p>Women come here, and so do men and children. Many of our clients have been coming since the first days.</p>
+                    <p>How you look matters. How you feel when you leave matters just as much, and Samira has run the salon that way from the start.</p>
+                    <a class="link" href="index.html#reviews">Read what clients say <svg class="icon" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></a>
                 </div>
-                <div class="about-content">
-                    <div class="about-text">
-                        <h3>A Passion for Beauty Since 2010</h3>
-                        <p>Eve beauty Salon & Spa
-                            was founded in 2010 with a simple yet powerful vision: to create a space where clients could
-                            receive exceptional beauty services in a welcoming, luxurious environment. What began as a
-                            small salon with just three stylists has grown into a full-service beauty destination with a
-                            team of dedicated professionals.</p>
-                        <p>Our founder, <b>Samira</b>, brought over 15 years of industry experience when she opened
-                            Samira beautician. Her commitment to quality, continuous education, and client satisfaction
-                            has shaped our salon's culture and values. Today, we continue to uphold these principles in
-                            every service we provide.</p>
-                        <p>We take pride in our diverse clientele, serving men, women, and children of all ages. Our
-                            salon has been recognized for excellence in the community, winning local awards for "Best
-                            Hair Salon" three years in a row. But our greatest achievement is the loyalty of our
-                            clients, many of whom have been with us since our doors first opened.</p>
-                        <p>At Samira beautician, we believe that beauty services are about more than just
-                            appearance—they're about how they make you feel. Our goal with every client is to enhance
-                            natural beauty while boosting confidence and well-being.</p>
-                    </div>
-                    <div class="about-image">
-                        <img src="images/placeholders/SamiraIMG1.jpg" alt="Eve beauty Salon & Spa
-                         Interior">
-                    </div>
-                </div>
+                <figure data-reveal="photo"><img src="images/eve/salon.webp" srcset="images/eve/salon-s.webp 640w, images/eve/salon.webp 1200w" sizes="(min-width: 900px) 60vw, 130vw" width="1200" height="896" loading="lazy" alt="Inside the salon: three lit pill-shaped mirrors, black and gold barber chairs and a crystal chandelier"></figure>
             </div>
         </section>
 
-        <!-- Our Values Section -->
-        <section class="section" style="background-color: var(--light-gray);">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Our Values</h2>
-                </div>
-                <div
-                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; text-align: center;">
+        <section class="section coal">
+            <div class="wrap expect">
+                <figure class="chairs">
+                    <div data-reveal="photo"><div><img src="images/eve/salon-tall.webp" width="864" height="848" loading="lazy" alt="Two black and gold barber chairs, with a blue plane-shaped children's chair between them"></div></div>
+                    <figcaption>The blue plane is the children’s chair.</figcaption>
+                </figure>
+                <div class="promises" data-reveal>
+                    <h2>What to expect in the chair</h2>
                     <div>
-                        <i class="fas fa-heart" style="font-size: 3rem; color: var(--gold); margin-bottom: 20px;"></i>
-                        <h3 style="color: var(--dark-blue); margin-bottom: 15px; font-size: 1.5rem;">Passion</h3>
-                        <p>We are passionate about beauty and dedicated to helping our clients look and feel their best.
-                            Our enthusiasm shows in every service we provide.</p>
+                        <h3>We talk before we start</h3>
+                        <p>Tell us what you want, what you do not want, and how much time you like to spend on your hair in the morning. Nobody picks up the scissors first.</p>
                     </div>
                     <div>
-                        <i class="fas fa-star" style="font-size: 3rem; color: var(--gold); margin-bottom: 20px;"></i>
-                        <h3 style="color: var(--dark-blue); margin-bottom: 15px; font-size: 1.5rem;">Excellence</h3>
-                        <p>We strive for excellence in everything we do, from the products we use to the techniques we
-                            employ. We never stop learning and improving.</p>
+                        <h3>Trained, and still learning</h3>
+                        <p>Everyone on the team is certified in their specialty and keeps training as techniques change.</p>
                     </div>
                     <div>
-                        <i class="fas fa-users" style="font-size: 3rem; color: var(--gold); margin-bottom: 20px;"></i>
-                        <h3 style="color: var(--dark-blue); margin-bottom: 15px; font-size: 1.5rem;">Community</h3>
-                        <p>We value our role in the community and strive to create a welcoming environment where
-                            everyone feels comfortable and appreciated.</p>
+                        <h3>Professional products only</h3>
+                        <p>We choose them for the result, and because they take care of your hair and skin.</p>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Our Team Section -->
-        <section class="section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Meet Our Team</h2>
-                </div>
-                <p style="text-align: center; max-width: 800px; margin: 0 auto 50px;">Our talented team of professionals
-                    brings years of experience and a passion for beauty to every service. Each team member is certified
-                    in their specialty and participates in ongoing education to stay current with the latest trends and
-                    techniques.</p>
-                <div class="team-grid">
-                    <div class="team-member">
-                        <div class="team-member-img">
-                            <img src="images/placeholders/SamiraIMG2.jpg" alt="SAMIRA - Founder & Master Stylist">
+                    <div class="own-room">
+                        <div>
+                            <h3>A private room if you wear the hijab</h3>
+                            <p>Have your hair done behind a closed door, away from the main floor. Ask when you book and the room will be ready for you.</p>
                         </div>
-                        <div class="team-member-info">
-                            <h3>Samira</h3>
-                            <p>Founder & Master Stylist</p>
-                            <p>With over 20 years of experience, Samira specializes in precision cutting, color
-                                correction, and keratin treatments. Her vision and passion drive our salon's commitment
-                                to excellence.</p>
-                            <div class="social-links">
-                                <a href="https://www.instagram.com/samira.beautician"><i
-                                        class="fab fa-instagram"></i></a>
-                                <a href="https://www.facebook.com/share/1FeZ7F1siq/?mibextid=wwXIfr"><i
-                                        class="fab fa-facebook-f"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="team-member">
-                        <div class="team-member-img"  style="width: 400px; height: 400px; overflow: hidden;">
-                            <img src="images/collegue1.jpg" alt="Tima - Senior Colorist">
-                        </div>
-                        <div class="team-member-info">
-                            <h3>Tima</h3>
-                            <p>Senior Colorist</p>
-                            <p>Tima is our color expert, known for creating stunning, natural-looking highlights and
-                                balayage. She has a special talent for finding the perfect shade to complement each
-                                client's skin tone.</p>
-                            <div class="social-links">
-                                <a href="#"><i class="fab fa-instagram"></i></a>
-                                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                            </div>
-                        </div>
+                        <a class="btn btn-line" href="https://wa.me/15068995120?text=Hello%20Samira%2C%20I%20would%20like%20to%20book%20the%20private%20room.">Ask for the private room</a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Why Choose Us Section -->
-        <section class="section" style="background-color: var(--dark-blue); color: var(--white);">
-            <div class="container">
-                <div class="section-title">
-                    <h2 style="color: var(--gold);">Why Choose Samira beautician</h2>
-                </div>
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px;">
-                    <div>
-                        <i class="fas fa-certificate"
-                            style="font-size: 2.5rem; color: var(--gold); margin-bottom: 20px;"></i>
-                        <h3 style="color: var(--gold); margin-bottom: 15px;">Certified Professionals</h3>
-                        <p>Our team consists of certified professionals who regularly update their skills through
-                            advanced training and education.</p>
-                    </div>
-                    <div>
-                        <i class="fas fa-gem" style="font-size: 2.5rem; color: var(--gold); margin-bottom: 20px;"></i>
-                        <h3 style="color: var(--gold); margin-bottom: 15px;">Premium Products</h3>
-                        <p>We use only high-quality, professional-grade products that deliver exceptional results while
-                            caring for your hair and skin.</p>
-                    </div>
-                    <div>
-                        <i class="fas fa-smile" style="font-size: 2.5rem; color: var(--gold); margin-bottom: 20px;"></i>
-                        <h3 style="color: var(--gold); margin-bottom: 15px;">Personalized Service</h3>
-                        <p>We take the time to understand your unique needs and preferences, ensuring a customized
-                            experience every time.</p>
-                    </div>
-                    <div>
-                        <i class="fas fa-spa" style="font-size: 2.5rem; color: var(--gold); margin-bottom: 20px;"></i>
-                        <h3 style="color: var(--gold); margin-bottom: 15px;">Relaxing Environment</h3>
-                        <p>Our salon is designed to provide a peaceful, luxurious atmosphere where you can relax and
-                            enjoy your beauty experience.</p>
+        <!-- Gold band: the same on every page -->
+        <section class="visit">
+            <div class="wrap">
+                <h2 data-reveal>16 Waterloo Street</h2>
+                <div class="visit-grid">
+                    <dl>
+                        <div><dt data-hours>Hours</dt><dd>Monday to Saturday<br>10 AM to 7 PM</dd></div>
+                        <div><dt>Call or text</dt><dd><a href="tel:+15068995120">(506) 899-5120</a></dd></div>
+                        <div><dt>Find us</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=16+Waterloo+St+Moncton+NB+E1C+1A8">Moncton, NB E1C 1A8</a></dd></div>
+                    </dl>
+                    <div class="btn-row">
+                        <a class="btn" href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true">Book a visit</a>
+                        <a class="btn btn-line" href="contact.html">Contact</a>
                     </div>
                 </div>
-            </div>
-        </section>
-
-        <!-- Testimonials Section -->
-        <section class="section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Client Testimonials</h2>
-                </div>
-                <div style="max-width: 800px; margin: 0 auto; text-align: center;">
-                    <div style="margin-bottom: 40px;">
-                        <p style="font-size: 1.2rem; font-style: italic; margin-bottom: 20px;">"I've been a client at
-                            Samira beautician for over three years, and I wouldn't trust anyone else with my hair.
-                            Isabella and her team are true professionals who take the time to listen and deliver exactly
-                            what I want."</p>
-                        <p style="color: var(--gold); font-weight: 600;">- Rebecca Anderson</p>
-                    </div>
-                    <div style="margin-bottom: 40px;">
-                        <p style="font-size: 1.2rem; font-style: italic; margin-bottom: 20px;">"As someone who was
-                            always nervous about getting my eyebrows done, finding Sophia was a game-changer. She has a
-                            gentle touch and an amazing eye for what shapes will complement your face."</p>
-                        <p style="color: var(--gold); font-weight: 600;">- James Wilson</p>
-                    </div>
-                    <div>
-                        <p style="font-size: 1.2rem; font-style: italic; margin-bottom: 20px;">"The atmosphere at Samira
-                            beautician is so welcoming and relaxing. From the moment you walk in, you're treated like
-                            family. And the results speak for themselves—I always leave feeling beautiful and
-                            confident."</p>
-                        <p style="color: var(--gold); font-weight: 600;">- Maria Gonzalez</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Call to Action Section -->
-        <section class="section" style="background-color: var(--dark-blue); color: var(--white);">
-            <div class="container" style="text-align: center;">
-                <h2 style="color:var(--rose-gold) ; font-size: 2.5rem; margin-bottom: 20px;">Experience the Elegance
-                    Difference</h2>
-                <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto 30px;">We invite you to visit our salon
-                    and discover why our clients choose us for all their beauty needs. Book your appointment today and
-                    join the Samira beautician family.</p>
-                <a href="https://www.fresha.com/a/kingsman-moncton-154-humphrey-street-j0wposot/all-offer?venue=true"
-                    class="btn">Book an Appointment</a>
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-container">
-                <div class="footer-about">
-                    <div class="footer-logo">
-                        <img src="images/logo.png" alt="Eve beauty Salon & Spa
-                         Logo">
-                        <h4>Eve beauty Salon & Spa</h4>
-                    </div>
-                    <p>Providing premium hair and beauty services for men, women, and children. Our mission is to help
-                        you look and feel your absolute best.</p>
-                    <div class="social-links">
-                        <a href="https://wa.me/15068995120?text=Hello%20Samira%2C%20I%27m%20interested%20in%20your%20beauty%20services." 
-   target="_blank" 
-   class="whatsapp-link">
-  <i class="fab fa-whatsapp"></i></a>
-                        <a href="https://www.facebook.com/Samira.beauty.center"><i
-                                class="fab fa-facebook-f"></i></a>
-                        <a href="https://www.instagram.com/samira.beautician"><i class="fab fa-instagram"></i></a>
-
+    <!-- Footer: the same on every page -->
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/eve/mark.webp" alt="" width="128" height="128" loading="lazy">
+                    <p>Eve Beauty Salon & Spa. Hair and beauty for women, men and children in Moncton since 2010.</p>
+                    <div class="social">
+                        <a href="https://www.instagram.com/samira.beautician" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#instagram"/></svg></a>
+                        <a href="https://www.facebook.com/Samira.beauty.center" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#facebook"/></svg></a>
+                        <a href="https://wa.me/15068995120?text=Hello%20Samira%2C%20I%27m%20interested%20in%20your%20beauty%20services." aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#whatsapp"/></svg></a>
                     </div>
                 </div>
-                <div class="footer-links">
-                    <h3 class="footer-heading">Quick Links</h3>
+                <div>
+                    <h2>Explore</h2>
                     <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About Us</a></li>
                         <li><a href="services.html">Services</a></li>
                         <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
-                <div class="footer-links">
-                    <h3 class="footer-heading">Services</h3>
+                <div>
+                    <h2>Popular</h2>
                     <ul>
-                        <li><a href="services.html#hair">Hair Styling</a></li>
-                        <li><a href="services.html#treatments">Hair Treatments</a></li>
-                        <li><a href="services.html#facial">Facial Treatments</a></li>
-                        <li><a href="services.html#eyebrows">Eyebrow Services</a></li>
-                        <li><a href="services.html#waxing">Waxing & Threading</a></li>
+                        <li><a href="services.html#hair">Haircuts and colour</a></li>
+                        <li><a href="services.html#treatments">Keratin treatment</a></li>
+                        <li><a href="services.html#eyebrows">Brows and lashes</a></li>
+                        <li><a href="services.html#facial">Facials</a></li>
+                        <li><a href="services.html#packages">Bridal package</a></li>
                     </ul>
                 </div>
-                <div class="footer-hours">
-                    <h3 class="footer-heading">Opening Hours</h3>
-                    <p><span>Monday - Friday:</span> 10:00 AM - 7:00 PM</p>
-                    <p><span>Saturday:</span> 10:00 AM - 7:00 PM</p>
-                    <!-- <p><span>Sunday:</span> 11:00 AM - 5:00 PM</p> -->
-                    <p style="margin-top: 20px;"><i class="fas fa-phone"
-                            style="color: var(--gold); margin-right: 10px;"></i><a href="tel:+15068995120">+1 (506)
-                            899-5120</a></p>
-                    <p><i class="fas fa-envelope" style="color: var(--gold); margin-right: 10px;"></i> <a
-                            href="mailto:samira.goodarziii@gmail.com">samira.goodarziii@gmail.com</a></p>
+                <div>
+                    <h2>Visit</h2>
+                    <ul>
+                        <li><a href="https://www.google.com/maps/search/?api=1&query=16+Waterloo+St+Moncton+NB+E1C+1A8">16 Waterloo Street, Moncton</a></li>
+                        <li><a href="tel:+15068995120">(506) 899-5120</a></li>
+                        <li><a href="mailto:samira.goodarziii@gmail.com">samira.goodarziii@gmail.com</a></li>
+                    </ul>
+                    <p>Monday to Saturday, 10 AM to 7 PM</p>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Eve beauty Salon & Spa
-                    . All Rights Reserved.</p>
-            </div>
+            <p class="legal">© <span data-year>2026</span> Eve Beauty Salon & Spa</p>
         </div>
     </footer>
 
+    <!-- Phones only: call, WhatsApp and book stay under the thumb -->
+    <nav class="dock" aria-label="Quick contact">
+        <a href="tel:+15068995120"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#phone"/></svg>Call</a>
+        <a href="https://wa.me/15068995120?text=Hello%20Samira%2C%20I%27m%20interested%20in%20your%20beauty%20services."><svg class="icon" aria-hidden="true"><use href="images/icons.svg#whatsapp"/></svg>WhatsApp</a>
+        <a href="https://www.fresha.com/a/samira-moncton-16-waterloo-street-w3x3i9ch/booking?allOffer=true"><svg class="icon" aria-hidden="true"><use href="images/icons.svg#calendar"/></svg>Book</a>
+    </nav>
 </body>
 
 </html>

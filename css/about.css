@@ -1,0 +1,76 @@
+/* About page only */
+
+/* Both people on the first screen: Samira in her lit mirror, Tima out of the dark beside her */
+.people { padding-top: calc(var(--header) + clamp(24px, 2.6vw, 48px)); padding-bottom: clamp(24px, 3vw, 48px); }
+.people .wrap { display: grid; gap: 44px; }
+.people .lede { margin: 18px 0 26px; }
+.person h2 { margin-top: 22px; }
+.person p { margin-top: 8px; max-width: 30em; }
+.person .link { margin-top: 6px; }
+.person .mirror { width: min(76vw, 330px); height: min(112vw, 500px); margin-inline: auto; }
+/* Zoomed past the frame of the mirror she is standing at, so there is only one frame */
+.person .mirror img { transform: scale(1.16); transform-origin: 50% 42%; clip-path: inset(5.8% 6.9% 8% round 999px); }
+.portrait { position: relative; overflow: hidden; height: min(112vw, 500px); margin-inline: calc(-1 * var(--gutter)); }
+.portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 42% 12%; }
+/* Warms the blue wall behind her toward the salon's gold, then lets the edges go dark */
+.portrait::before { content: ""; position: absolute; inset: 0; background: var(--gold); mix-blend-mode: multiply; opacity: .5; }
+.portrait::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(to top, var(--black), transparent 34%),
+    linear-gradient(to right, var(--black), transparent 26%),
+    linear-gradient(to left, var(--black), transparent 26%),
+    linear-gradient(to bottom, var(--black), transparent 18%);
+}
+@media (min-width: 700px) {
+  .people .wrap { grid-template-columns: 1fr 1fr; gap: 40px clamp(32px, 4vw, 64px); }
+  .people-copy { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: end; }
+  .people-copy h1 { grid-row: 1 / span 2; align-self: start; }
+  .people .lede { margin: 0; }
+  .people-copy .btn-row { grid-column: 2; margin-top: 22px; }
+  .person .mirror { width: 88%; height: clamp(420px, 60vw, 600px); }
+  .portrait { height: clamp(420px, 60vw, 600px); margin-inline: 0; }
+}
+@media (min-width: 1200px) {
+  .people .wrap { grid-template-columns: 1.15fr .85fr 1fr; }
+  .people-copy { grid-column: auto; display: block; align-self: center; }
+  .people .lede { margin: 20px 0 30px; }
+  .people-copy .btn-row { margin: 0; }
+  .person .mirror, .portrait { width: 100%; height: clamp(400px, 57svh, 640px); }
+}
+.js .people-copy, .js .portrait { animation: people-in 1s var(--ease) both; }
+.js .portrait { animation-delay: .3s; }
+@keyframes people-in { from { opacity: 0; transform: translateY(30px); } }
+
+/* How it started, beside the room it happened in */
+.story { display: grid; gap: 32px; }
+.story-text { display: grid; gap: 16px; }
+.story-text p { max-width: 36em; }
+.story-text .link { justify-self: start; }
+.story figure { margin-inline: calc(-1 * var(--gutter)); overflow: hidden; }
+.story figure img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 28% 50%; }
+@media (min-width: 700px) { .story figure img { aspect-ratio: 3 / 2; object-position: 50% 62%; } }
+@media (min-width: 900px) {
+  .story { grid-template-columns: 1fr 1.35fr; gap: clamp(40px, 5vw, 88px); align-items: center; }
+  .story figure { margin-left: 0; margin-right: calc(-1 * max(var(--gutter), (100vw - var(--wide)) / 2)); }
+}
+
+/* What to expect */
+.expect { display: grid; gap: 40px; }
+.chairs > div > div { overflow: hidden; aspect-ratio: 1; }
+.chairs img { width: 172.8%; max-width: none; margin: -66% 0 0 -56%; }
+.chairs figcaption { margin-top: 12px; }
+@media (max-width: 899px) { .chairs { order: 1; } }
+.promises { display: grid; gap: 30px; }
+.promises p { margin-top: 10px; }
+.own-room { display: grid; gap: 22px; padding-top: 28px; border-top: 1px solid var(--line); }
+.own-room .btn { justify-self: start; }
+@media (min-width: 900px) {
+  .expect { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(40px, 5vw, 88px); align-items: center; }
+}
+@media (min-width: 1200px) {
+  .expect { grid-template-columns: minmax(0, 500px) minmax(0, 1fr); }
+  .promises { grid-template-columns: repeat(3, 1fr); gap: 40px clamp(28px, 2.6vw, 44px); }
+  .promises h2, .own-room { grid-column: 1 / -1; }
+  .own-room { grid-template-columns: 1fr auto; align-items: center; gap: 40px; padding-top: 36px; }
+}

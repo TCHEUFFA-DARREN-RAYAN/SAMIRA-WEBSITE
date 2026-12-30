@@ -1,0 +1,215 @@
+/* Services and prices */
+html { --bar: 56px; scroll-padding-top: calc(var(--header) + var(--bar) - 1px); }
+.price-list { --edge: max(var(--gutter), (100vw - var(--wide)) / 2); }
+.price-list > section { position: relative; }
+.old-id { position: absolute; top: 0; }
+
+.services-head .btn-row { margin-top: 24px; }
+@media (min-width: 900px) {
+  .services-head { padding-bottom: 48px; }
+  .services-head .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: end; }
+  .services-head .lede { margin: 0; }
+}
+
+/* Category bar */
+.cats { position: sticky; top: calc(var(--header) - 1px); z-index: 20; background: var(--black); border-block: 1px solid var(--line); }
+.cats ul { position: relative; display: flex; justify-content: space-between; gap: 26px; overflow-x: auto; scrollbar-width: none; padding-inline: var(--gutter) 64px; mask-image: linear-gradient(90deg, #000 calc(100% - 64px), transparent); }
+.cats ul::-webkit-scrollbar { display: none; }
+.cats li { flex: none; }
+.cats a { position: relative; display: flex; align-items: center; height: calc(var(--bar) - 2px); color: var(--cream); font-size: 1rem; text-decoration: none; transition: color .3s; }
+.cats a::after { content: ""; position: absolute; inset: auto 0 0; height: 3px; background: var(--gold); transform: scaleX(0); transition: transform .5s var(--ease); }
+.cats a[aria-current] { color: var(--gold); }
+.cats a[aria-current]::after { transform: none; }
+.cats a:focus-visible { outline-offset: -6px; }
+@media (hover: hover) { .cats a:hover { color: var(--gold); } }
+@media (min-width: 1120px) { .cats ul { padding-inline: max(var(--gutter), (100% - var(--wide)) / 2); mask-image: none; } }
+
+/* One price: name and price on a line, what you get underneath */
+.rates li, .rate { display: grid; grid-template-columns: 1fr auto; align-items: baseline; align-content: start; gap: 6px 20px; }
+.rates li { padding: 20px 0 22px; border-top: 1px solid var(--line); }
+.rates p, .rate p { grid-column: 1 / -1; max-width: 34em; }
+.rates p a, .nails-lists p a { color: var(--gold); text-underline-offset: 4px; }
+.rates .price, .rate .price { font-size: 1.35rem; line-height: 1.2; }
+.rates + .btn { margin-top: 8px; }
+.rate .btn { justify-self: start; margin-top: 18px; }
+.cat-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; }
+@media (min-width: 900px) { .rates .price, .rate .price { font-size: 1.45rem; } }
+
+/* Hair: portraits hanging from the category bar */
+.hang { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; align-items: start; }
+.hang img { width: 100%; height: 48vw; object-fit: cover; }
+.hang > :nth-child(2) img { height: 58vw; }
+.hang > :nth-child(3) img { height: 42vw; }
+.hang > :nth-child(n+4) { display: none; }
+.hair-body { display: grid; gap: 24px; padding-block: 36px var(--section); }
+@media (min-width: 900px) {
+  .hang { grid-template-columns: 1fr 1fr .85fr 1.05fr 1.1fr; gap: 12px; }
+  .hang > :nth-child(n) { display: block; }
+  .hang img { height: clamp(260px, 25vw, 480px); }
+  .hang > :nth-child(2) img { height: clamp(300px, 29vw, 560px); }
+  .hang > :nth-child(3) img { height: clamp(230px, 22vw, 420px); }
+  .hang > :nth-child(5) img { height: clamp(290px, 28vw, 530px); }
+  .hair-body { padding-top: 56px; gap: 36px; }
+  .hair .rates { display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(40px, 4vw, 72px); }
+}
+@media (min-width: 1400px) { .hair .rates { grid-template-columns: repeat(3, 1fr); } }
+
+/* Treatments. Phones: the title sits beside the second photo. Wide: both photos and the prices share one row. */
+.treat-photos { position: relative; padding-bottom: 27vw; }
+.treat-main img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.treat-small { position: absolute; right: var(--gutter); bottom: 0; width: 41vw; border: 6px solid var(--coal); }
+.treat-small img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.treat-body { padding: 0 var(--gutter) var(--section); }
+.treat-body h2 { display: grid; align-content: center; height: 27vw; margin: -27vw 50vw 20px 0; }
+@media (min-width: 900px) {
+  .treatments { display: grid; grid-template-columns: 60vw 1fr; gap: clamp(36px, 4vw, 80px); align-items: center; padding-block: var(--section); }
+  .treat-photos { display: grid; grid-template-columns: 1.9fr 1fr; gap: 12px; padding: 0; }
+  .treat-small { position: static; width: auto; border: 0; }
+  .treat-main img, .treat-small img { height: clamp(300px, 29vw, 600px); aspect-ratio: auto; }
+  .treat-body { padding: 0 var(--edge) 0 0; }
+  .treat-body h2 { display: block; height: auto; margin: 0 0 28px; }
+}
+
+/* Brows and lashes: photos of different widths, each standing on its own price */
+.brows, .facial, .nails, .henna, .packages { padding-block: var(--section); }
+.brow-row li { padding-top: 0; }
+.brow-row li > div { grid-column: 1 / -1; margin: 24px calc(-1 * var(--gutter)) 12px; }
+.brow-row li:first-child { border-top: 0; }
+.brow-row img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+@media (max-width: 899px) {
+  .brow-row li:nth-child(n+2) { padding-top: 20px; }
+  .brow-row li:nth-child(n+2) > div { display: none; }
+}
+@media (min-width: 900px) {
+  .brow-row { display: grid; grid-template-columns: 1.45fr 1.2fr 1fr; gap: clamp(18px, 1.8vw, 28px); margin-top: 36px; }
+  .brow-row li { border: 0; padding-bottom: 0; }
+  .brow-row li > div { margin: 0 0 14px; }
+  .brow-row img { height: clamp(280px, 25vw, 460px); aspect-ratio: auto; }
+}
+@media (min-width: 900px) and (max-width: 1199px) { .brow-row li { grid-template-columns: 1fr; } }
+
+/* Facials: two photos of different sizes, each with its own price */
+.facial-grid { display: grid; gap: 28px; }
+.facial-one > :first-child { margin-inline: calc(-1 * var(--gutter)); }
+.facial-two > :first-child { margin-left: 22vw; margin-right: calc(-1 * var(--gutter)); }
+.facial img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.facial .rate { margin-top: 18px; }
+@media (min-width: 900px) {
+  .facial-grid { grid-template-columns: 1.35fr 1fr; grid-template-rows: auto 1fr; gap: 36px clamp(36px, 4vw, 72px); }
+  .facial-one { grid-area: 1 / 1 / 3 / 2; display: grid; grid-template-rows: 1fr auto; }
+  .facial .cat-head { grid-area: 1 / 2; }
+  .facial-two { grid-area: 2 / 2; }
+  .facial-one > :first-child, .facial-two > :first-child { margin-inline: 0; }
+  .facial-one > :first-child { position: relative; min-height: 100%; }
+  .facial-one img { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; }
+  .facial-two img { aspect-ratio: 16 / 10; }
+}
+
+/* Nails: short lists beside five photos that stand like the fingers of a hand */
+.nails-grid { display: grid; gap: 32px; }
+.fingers { order: -1; display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; align-items: end; margin-inline: calc(-1 * var(--gutter)); }
+.nails-grid .cat-head { order: -2; }
+.fingers img { width: 100%; object-fit: cover; height: calc(var(--h) * .58vw); }
+.fingers > :nth-child(1) { --h: 72; }
+.fingers > :nth-child(2) { --h: 92; }
+.fingers > :nth-child(3) { --h: 100; }
+.fingers > :nth-child(4) { --h: 90; }
+.fingers > :nth-child(5) { --h: 60; }
+@media (prefers-reduced-motion: no-preference) { .js .fingers [data-reveal]:not(.is-in) > * { clip-path: inset(calc(100% - 1px) 0 0 0); } }
+.nails-lists { display: grid; gap: 36px; }
+.mini { margin-top: 12px; }
+.mini div { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 11px 0; border-top: 1px solid var(--line); }
+.mini dt { color: var(--cream); }
+.mini dd { font-size: 1.25rem; line-height: 1.2; }
+.nails-lists p { margin-top: 14px; }
+@media (min-width: 900px) {
+  .nails-grid { grid-template-columns: 1.2fr 1fr; grid-template-rows: auto 1fr; gap: 36px clamp(40px, 4.5vw, 88px); }
+  .nails-grid .cat-head { grid-area: 1 / 1; }
+  .nails-lists { grid-area: 2 / 1; grid-template-columns: 1fr 1fr; gap: 28px clamp(28px, 3vw, 56px); }
+  .nails-lists > :first-child { grid-row: span 2; }
+  .fingers { order: 0; grid-area: 1 / 2 / 3 / 3; gap: clamp(8px, .8vw, 14px); margin: 0; }
+  .fingers > div { height: calc(var(--h) * 1%); }
+  .fingers img { height: 100%; }
+}
+
+/* Waxing: half photo, half prices */
+.wax-photo img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.wax-body { padding: 36px var(--gutter) var(--section); }
+.wax-body h2 { margin-bottom: 20px; }
+@media (min-width: 900px) {
+  .waxing { display: grid; grid-template-columns: 1fr 1fr; }
+  .wax-photo { grid-area: 1 / 2; position: relative; }
+  .wax-photo img { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; }
+  .wax-body { grid-area: 1 / 1; padding: var(--section) clamp(40px, 5vw, 88px) var(--section) var(--edge); }
+  .wax-body h2 { margin-bottom: 32px; }
+}
+
+/* Henna and piercing: photo, price, photo, price */
+.henna-photo { margin: 24px 22vw 0 calc(-1 * var(--gutter)); }
+.pierce-photo { margin: 44px calc(-1 * var(--gutter)) 0 22vw; }
+.henna .rate { margin-top: 18px; }
+.henna img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+@media (min-width: 900px) {
+  .henna-grid { display: grid; grid-template-columns: 1.15fr .85fr 1.15fr .85fr; grid-template-rows: 1fr auto auto 1fr; column-gap: clamp(20px, 2.4vw, 40px); }
+  .henna-photo { grid-area: 1 / 1 / 5 / 2; margin: 0; }
+  .henna h2 { grid-area: 2 / 2; margin-bottom: 26px; }
+  .henna-rate { grid-area: 3 / 2; }
+  .pierce-photo { grid-area: 1 / 3 / 5 / 4; margin: 0; }
+  .pierce-rate { grid-area: 1 / 4 / 5 / 5; align-self: center; }
+  .henna .rate { margin: 0; grid-template-columns: 1fr; }
+  .henna img { height: clamp(360px, 27vw, 520px); aspect-ratio: auto; }
+}
+
+/* Tattoo: a dark photo behind, prices on a black panel */
+.tattoo-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.tattoo-body { position: relative; padding: 0 var(--gutter) var(--section); }
+@media (max-width: 899px) {
+  .tattoo-photo { position: relative; }
+  .tattoo-photo::after { content: ""; position: absolute; inset: 50% 0 0; background: linear-gradient(transparent, rgb(8 7 6 / .9)); }
+  .tattoo-body h2 { display: grid; align-content: end; height: 6rem; margin-top: -6rem; padding-bottom: 14px; }
+}
+.tattoo-body ul { margin-top: 0; }
+.tattoo-body li { display: grid; grid-template-columns: 96px 1fr; gap: 18px; padding: 22px 0; border-top: 1px solid var(--line); }
+.tattoo-body li img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+@media (max-width: 559px) { .tattoo-body .rate { grid-template-columns: 1fr; } }
+@media (min-width: 900px) {
+  .tattoo { padding: clamp(64px, 7vw, 130px) var(--edge) 0; }
+  .tattoo-photo { position: absolute; inset: 0; }
+  .tattoo-photo img { height: 100%; aspect-ratio: auto; }
+  .tattoo-body { width: min(56%, 820px); margin: 0 0 0 auto; padding: clamp(36px, 3.4vw, 60px); background: var(--black); }
+  .tattoo-body ul { margin-top: 24px; }
+  .tattoo-body li { grid-template-columns: 150px 1fr; gap: 28px; }
+  .tattoo-body li img { aspect-ratio: 1; }
+}
+
+/* Packages */
+.packages { overflow-x: clip; }
+.packages-head .lede { margin-top: 10px; }
+.packages article .price { font-size: 2.2rem; line-height: 1.1; margin-top: 6px; }
+.packages li { padding: 10px 0; border-top: 1px solid var(--line); color: var(--cream); }
+.packages article ul { margin: 18px 0 24px; border-bottom: 1px solid var(--line); }
+.bridal { display: grid; gap: 36px; margin-top: 36px; }
+.bridal .mirror { width: min(68vw, 290px); height: min(104vw, 440px); margin-inline: auto; }
+.bridal-more { display: none; }
+.duo { display: grid; gap: 52px; margin-top: 60px; }
+.duo article { display: grid; gap: 24px; }
+.duo-photo { margin-inline: calc(-1 * var(--gutter)); }
+.duo-photo img { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; }
+@media (min-width: 900px) {
+  .packages article .price { font-size: 2.75rem; }
+  .bridal { grid-template-columns: 340px 1fr; gap: clamp(48px, 5vw, 96px); align-items: center; margin-top: 48px; }
+  .bridal .mirror { width: 100%; height: 520px; }
+  .duo { grid-template-columns: 1fr 1fr; gap: 12px; margin-top: clamp(56px, 6vw, 96px); }
+  .duo article { grid-template-columns: 1fr 1fr; gap: clamp(24px, 2.6vw, 48px); align-items: center; }
+  .duo article:first-child .duo-photo { order: 1; }
+  .duo-photo { margin: 0; }
+  .duo-photo img { height: clamp(420px, 30vw, 540px); aspect-ratio: auto; }
+}
+@media (min-width: 1200px) {
+  .bridal { grid-template-columns: 340px 1fr 1.6fr; }
+  .bridal-more { display: block; order: 1; }
+  .bridal-more img { width: 100%; aspect-ratio: 683 / 536; object-fit: cover; }
+}
+
+/* Tablets: the phone layout, with photos kept to a sensible height */
+@media (min-width: 600px) and (max-width: 899px) { .price-list figure img, .price-list [data-reveal="photo"]:not(.treat-main) img { max-height: 380px; } }

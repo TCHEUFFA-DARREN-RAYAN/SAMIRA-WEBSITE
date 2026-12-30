@@ -10,6 +10,17 @@ const PORT = process.env.PORT || 3000;
 // Middleware
 app.use(cors());
 app.use(express.json());
+// Local preview of review.php, which only runs on the live server: shows the live reviews,
+// or the ones in data/reviews.json when offline. Reviews posted here are saved to data/reviews.json only.
+app.get('/review.php', async (req, res) => {
+    try {
+        const live = await fetch('https://evebeautysalonandspa.com/review.php', { signal: AbortSignal.timeout(4000) });
+        res.json(await live.json());
+    } catch (error) {
+        res.json(await loadReviews());
+    }
+});
+
 app.use(express.static(__dirname)); // Serve static files from root directory
 
 const REVIEWS_FILE = path.join(__dirname, 'data', 'reviews.json');
@@ -99,7 +110,7 @@ app.get('/api/reviews', async (req, res) => {
 });
 
 // POST /api/reviews - Add a new review
-app.post('/api/reviews', async (req, res) => {
+app.post(['/api/reviews', '/review.php'], async (req, res) => {
     try {
         const reviewData = req.body;
         
